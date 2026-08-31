@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWQZSPWD');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free IT &amp; Security Health Check | CLQ Technologies | Denver, CO</title>
+<meta name="description" content="Twelve plain questions about your office. Get an IT and security health score in about three minutes, plus a breakdown of where the gaps are. Built for Denver small businesses by CLQ Technologies.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://clqtechs.com/health-check.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clqtechs.com/health-check.html">
+<meta property="og:site_name" content="CLQ Technologies">
+<meta property="og:title" content="Free IT &amp; Security Health Check | CLQ Technologies">
+<meta property="og:description" content="Twelve plain questions. Nothing technical to look up. See where your network, cameras, access and backups actually stand.">
+<meta property="og:image" content="https://clqtechs.com/assets/unifi-full-stack-rack-hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free IT &amp; Security Health Check | CLQ Technologies">
+<meta name="twitter:description" content="Twelve plain questions. Nothing technical to look up. See where your network, cameras, access and backups actually stand.">
+<meta name="twitter:image" content="https://clqtechs.com/assets/unifi-full-stack-rack-hero.png">
+
+<!-- Fonts: Michroma (headings) + DM Sans (body), identical to the main site -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<!-- Tabler Icons (free icon font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<meta name="theme-color" content="#f5f9fc">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "IT & Security Health Check",
+  "url": "https://clqtechs.com/health-check.html",
+  "description": "A free twelve question self assessment that scores a small business network, cameras, access control, backups and support coverage.",
+  "isPartOf": { "@type": "WebSite", "name": "CLQ Technologies", "url": "https://clqtechs.com/" },
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "CLQ Technologies",
+    "telephone": "+1-720-599-0121",
+    "email": "support@clqbackoffice.com",
+    "areaServed": "Denver, CO",
+    "url": "https://clqtechs.com/"
+  }
+}
+</script>
+
+<style>
+/* ==========================================================================
+   health-check.html page-specific styles.
+   Inherits all tokens, fonts, buttons, nav and footer from style.css.
+   Every rule below is prefixed .hc- so nothing leaks into the rest of the site.
+   ========================================================================== */
+
+:root {
+  --hc-red: #e0533f;
+  --hc-red-bg: #fdeeeb;
+  --hc-amber-bg: #fdf3e0;
+  --hc-shadow: 0 4px 16px rgba(20, 40, 70, 0.06);
+  --hc-shadow-lift: 0 14px 30px rgba(20, 40, 70, 0.14);
+}
+
+.hc-main { min-height: 60vh; }
+.hc-wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+.hc-step { display: none; }
+.hc-step.is-on { display: block; animation: hcFade .3s ease both; }
+@keyframes hcFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------------- Intro ---------------- */
+.hc-intro { padding: 72px 0 90px; }
+.hc-intro h1 {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+.hc-intro h1 .accent {
+  background: linear-gradient(120deg, var(--blue-bright), var(--green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hc-lede { font-size: 16px; color: var(--text-dim); margin-bottom: 28px; max-width: 620px; }
+
+.hc-facts { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+.hc-fact {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px 16px;
+  font-size: 13.5px; color: var(--text-dim);
+}
+.hc-fact i { color: var(--blue); font-size: 16px; }
+.hc-fact b { color: var(--heading); font-weight: 500; }
+
+.hc-fine { font-size: 12.5px; color: var(--text-mute); line-height: 1.65; }
+.hc-covers { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 30px; }
+.hc-cover-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--surface-2); border: 0.5px solid var(--border);
+  border-radius: 20px; padding: 7px 15px;
+  font-size: 12.5px; color: var(--text-dim);
+}
+.hc-cover-pill i { color: var(--blue); font-size: 15px; }
+
+/* ---------------- Sector picker ---------------- */
+.hc-pick { padding: 60px 0 90px; }
+.hc-pick-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 32px 0 26px;
+}
+.hc-pick-btn {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+  text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 20px 18px;
+  color: var(--text); font-family: var(--font-body);
+  font-size: 15px; font-weight: 400; line-height: 1.35;
+  box-shadow: var(--hc-shadow);
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.hc-pick-btn:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: var(--hc-shadow-lift); }
+.hc-pick-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.hc-pick-btn i {
+  font-size: 20px; color: var(--blue);
+  width: 38px; height: 38px; border-radius: 10px;
+  background: var(--surface-2); border: 0.5px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---------------- Question runner ---------------- */
+.hc-quiz { padding: 44px 0 90px; }
+
+.hc-track { height: 4px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.hc-track-fill {
+  display: block; height: 100%; width: 0;
+  background: linear-gradient(90deg, var(--blue-bright), var(--blue));
+  border-radius: 4px; transition: width .35s cubic-bezier(.2,.7,.3,1);
+}
+.hc-meta {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; margin: 14px 0 26px;
+}
+.hc-count { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-mute); }
+.hc-cat-label {
+  font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--blue); font-weight: 500;
+  display: inline-flex; align-items: center; gap: 7px;
+}
+
+.hc-q {
+  font-family: var(--font-head);
+  color: var(--heading);
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+.hc-help { font-size: 14.5px; color: var(--text-mute); margin-bottom: 26px; max-width: 600px; }
+
+.hc-opts { display: flex; flex-direction: column; gap: 10px; }
+.hc-opt {
+  display: flex; align-items: center; gap: 14px;
+  width: 100%; text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 16px 18px;
+  color: var(--text); font-family: var(--font-body);
+  font-size: 15.5px; font-weight: 400; line-height: 1.45;
+  box-shadow: var(--hc-shadow);
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.hc-opt:hover { transform: translateY(-2px); border-color: var(--blue); box-shadow: var(--hc-shadow-lift); }
+.hc-opt:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.hc-opt.is-sel { border-color: var(--blue); background: var(--surface-2); }
+.hc-key {
+  flex-shrink: 0; width: 26px; height: 26px; border-radius: 7px;
+  background: var(--surface-2); border: 0.5px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 500; color: var(--blue);
+}
+.hc-opt:hover .hc-key, .hc-opt.is-sel .hc-key { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+.hc-runner-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; margin-top: 26px; flex-wrap: wrap;
+}
+.hc-back {
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-body); font-size: 13.5px; color: var(--text-mute);
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 0;
+}
+.hc-back:hover { color: var(--blue); }
+.hc-hint { font-size: 12px; color: var(--text-faint); }
+
+/* ---------------- Score dial ---------------- */
+.hc-score { padding: 56px 0 40px; }
+.hc-dial-row {
+  display: flex; align-items: center; gap: 34px; flex-wrap: wrap;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 32px;
+  box-shadow: var(--hc-shadow);
+}
+.hc-dial { position: relative; width: 180px; height: 180px; flex-shrink: 0; }
+.hc-dial svg { transform: rotate(-90deg); width: 180px; height: 180px; }
+.hc-dial-val {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.hc-num { font-family: var(--font-head); font-size: 40px; line-height: 1; color: var(--heading); }
+.hc-of {
+  font-size: 10.5px; letter-spacing: 1.2px; text-transform: uppercase;
+  color: var(--text-mute); margin-top: 9px; text-align: center;
+  max-width: 130px; line-height: 1.4;
+}
+.hc-verdict { flex: 1; min-width: 240px; }
+.hc-verdict h2 { font-size: 22px; margin-bottom: 10px; }
+.hc-verdict p { font-size: 14.5px; color: var(--text-dim); line-height: 1.65; }
+.hc-delta {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12.5px; font-weight: 500; padding: 7px 14px;
+  border-radius: 20px; margin-top: 16px;
+  background: var(--green-bg); color: #2f6b42; border: 0.5px solid var(--green-border);
+}
+.hc-delta.is-neutral { background: var(--surface-2); color: var(--text-mute); border-color: var(--border); }
+
+/* ---------------- Lead panel ---------------- */
+.hc-panel {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 30px 32px; margin-top: 24px;
+  box-shadow: var(--hc-shadow);
+}
+.hc-panel h3 { font-size: 16px; margin-bottom: 10px; }
+.hc-panel ul { margin-top: 14px; }
+.hc-panel li {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 14px; color: var(--text-dim); margin-bottom: 10px; line-height: 1.55;
+}
+.hc-panel li i { color: var(--green); font-size: 16px; margin-top: 2px; flex-shrink: 0; }
+
+.hc-field { margin-bottom: 16px; }
+.hc-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.hc-field label {
+  display: block; font-size: 12.5px; font-weight: 500;
+  color: var(--text-dim); margin-bottom: 7px;
+}
+.hc-field input, .hc-field select {
+  width: 100%; background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 13px 14px;
+  color: var(--text); font-family: var(--font-body); font-size: 15px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.hc-field input:focus, .hc-field select:focus {
+  outline: none; border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(43, 155, 255, 0.16);
+}
+.hc-field input:user-invalid { border-color: var(--hc-red); }
+.hc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* ---------------- Report ---------------- */
+.hc-report { padding: 48px 0 80px; }
+.hc-sub-head { margin: 46px 0 8px; }
+.hc-sub-head h3 { font-size: 17px; margin-bottom: 6px; }
+
+.hc-tiers { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 20px; }
+.hc-tier {
+  cursor: pointer; text-align: left;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 13px 18px;
+  font-family: var(--font-body); color: var(--text);
+  box-shadow: var(--hc-shadow);
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.hc-tier:hover { transform: translateY(-2px); border-color: var(--blue); box-shadow: var(--hc-shadow-lift); }
+.hc-tier:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.hc-tier.is-sel { border-color: var(--blue); background: var(--surface-2); }
+.hc-tier-name { font-size: 14.5px; font-weight: 500; display: block; }
+.hc-tier-sub { font-size: 11.5px; color: var(--text-mute); display: block; margin-top: 3px; }
+.hc-tier-flag {
+  display: inline-block; font-size: 9.5px; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--blue); margin-left: 7px; vertical-align: 1px;
+}
+
+.hc-cats { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+.hc-cat {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 18px 20px;
+  box-shadow: var(--hc-shadow);
+}
+.hc-cat-top { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+.hc-cat-name { font-size: 15px; font-weight: 500; color: var(--heading); display: flex; align-items: center; gap: 9px; }
+.hc-cat-name i { color: var(--blue); font-size: 17px; }
+.hc-pill {
+  font-size: 11px; letter-spacing: 0.8px; text-transform: uppercase; font-weight: 500;
+  padding: 4px 11px; border-radius: 20px; white-space: nowrap;
+}
+.hc-pill.g { background: var(--green-bg); color: #2f6b42; border: 0.5px solid var(--green-border); }
+.hc-pill.a { background: var(--hc-amber-bg); color: #8a5c07; border: 0.5px solid #f0d9a8; }
+.hc-pill.r { background: var(--hc-red-bg); color: #a8341f; border: 0.5px solid #f2c2b8; }
+
+.hc-bar {
+  position: relative; height: 9px; background: var(--surface-2);
+  border-radius: 9px; overflow: hidden; margin: 13px 0 11px;
+}
+.hc-bar-proj {
+  position: absolute; top: 0; left: 0; height: 100%; width: 0;
+  background: repeating-linear-gradient(45deg, rgba(43,155,255,.30) 0 5px, rgba(43,155,255,.16) 5px 10px);
+  border-radius: 9px; transition: width .55s cubic-bezier(.2,.7,.3,1);
+}
+.hc-bar-now {
+  position: absolute; top: 0; left: 0; height: 100%; width: 0;
+  border-radius: 9px; transition: width .55s cubic-bezier(.2,.7,.3,1);
+}
+.hc-bar-now.g { background: var(--green); }
+.hc-bar-now.a { background: var(--amber); }
+.hc-bar-now.r { background: var(--hc-red); }
+.hc-cat-note { font-size: 13.5px; color: var(--text-dim); line-height: 1.6; }
+
+.hc-cta {
+  background: var(--green-bg); border: 0.5px solid var(--green-border);
+  border-radius: var(--radius-lg); padding: 36px 32px; margin-top: 40px;
+}
+.hc-cta h2 { font-size: 21px; margin-bottom: 14px; }
+.hc-cta p { font-size: 14.5px; color: #2f6b42; line-height: 1.7; margin-bottom: 12px; }
+.hc-cta .hc-ask { color: #14361f; font-weight: 500; font-size: 15.5px; }
+.hc-cta-actions { display: flex; gap: 14px; flex-wrap: wrap; margin: 22px 0 20px; }
+.hc-cta .btn-primary { background: var(--green); color: #04140a; box-shadow: none; }
+.hc-cta .btn-outline { border-color: #8fcda2; color: #1f4a30; }
+.hc-cta .btn-outline:hover { border-color: var(--green); color: var(--green); }
+.hc-creds { font-size: 12.5px; color: #3f6b4d; line-height: 1.6; }
+
+.hc-report-foot { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 720px) {
+  .hc-wrap { padding: 0 20px; }
+  .hc-intro { padding: 48px 0 64px; }
+  .hc-intro h1 { font-size: 22px; line-height: 1.45; }
+  .hc-q { font-size: 16px; line-height: 1.55; }
+  .hc-opt { font-size: 15px; padding: 15px 16px; gap: 12px; }
+  .hc-pick-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .hc-pick-btn { padding: 16px 14px; font-size: 14px; }
+  .hc-row2 { grid-template-columns: 1fr; }
+  .hc-dial-row { padding: 24px; gap: 24px; justify-content: center; }
+  .hc-dial, .hc-dial svg { width: 150px; height: 150px; }
+  .hc-num { font-size: 34px; }
+  .hc-panel { padding: 24px 20px; }
+  .hc-cta { padding: 28px 22px; }
+  .hc-hint { display: none; }
+  .hc-meta { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hc-step.is-on { animation: none; }
+  .hc-opt:hover, .hc-tier:hover { transform: none; }
+  * { transition-duration: .01ms !important; }
+}
+
+/* ---------------- Print ---------------- */
+@media print {
+  .site-header, .site-footer, .hc-runner-foot, .hc-tiers, .hc-report-foot,
+  .hc-cta-actions, .hc-panel form, .hc-hint, .btn { display: none !important; }
+  body { background: #fff; }
+  .hc-cat, .hc-panel, .hc-cta, .hc-dial-row { box-shadow: none; border-color: #ccc; break-inside: avoid; }
+  .hc-report { padding: 0; }
+  a[href^="http"]:after { content: ""; }
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWQZSPWD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ NAV ============ -->
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html#top" class="brand">
+      <img src="assets/logo-header-dark.png" alt="CLQ Technologies" class="brand-mark-full">
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <i class="ti ti-menu-2" aria-hidden="true"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="services.html">Services</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#about">About</a>
+      <a href="tel:7205990121" class="nav-phone"><i class="ti ti-phone" aria-hidden="true"></i> 720-599-0121</a>
+      <a href="https://square.link/u/757MCDiY" target="_blank" rel="noopener" class="btn btn-primary btn-small">Book a Diagnostic</a>
+    </div>
+  </nav>
+</header>
+
+<main class="hc-main" id="top">
+
+  <!-- ==================================================== INTRO ==== -->
+  <section class="hc-step is-on hc-intro" id="hcIntro" aria-labelledby="hcIntroTitle">
+    <div class="hc-wrap">
+      <div class="tag">Free Self Assessment</div>
+      <h1 id="hcIntroTitle">How healthy is the tech running your business <span class="accent">right now?</span></h1>
+      <p class="hc-lede">Twelve plain questions. Nothing technical, nothing you need to look up. At the end you get a health score, a category by category breakdown of where the gaps sit, and what each level of work would change.</p>
+
+      <div class="hc-facts">
+        <div class="hc-fact"><i class="ti ti-list-check" aria-hidden="true"></i> <b>12</b> questions</div>
+        <div class="hc-fact"><i class="ti ti-clock" aria-hidden="true"></i> <b>3</b> minutes</div>
+        <div class="hc-fact"><i class="ti ti-lock-open-off" aria-hidden="true"></i> <b>No</b> login</div>
+        <div class="hc-fact"><i class="ti ti-currency-dollar-off" aria-hidden="true"></i> <b>Free</b>, always</div>
+      </div>
+
+      <div class="hc-covers">
+        <span class="hc-cover-pill"><i class="ti ti-router" aria-hidden="true"></i> Network &amp; Wi-Fi</span>
+        <span class="hc-cover-pill"><i class="ti ti-device-cctv" aria-hidden="true"></i> Cameras</span>
+        <span class="hc-cover-pill"><i class="ti ti-key" aria-hidden="true"></i> Access &amp; keys</span>
+        <span class="hc-cover-pill"><i class="ti ti-database" aria-hidden="true"></i> Files &amp; backup</span>
+        <span class="hc-cover-pill"><i class="ti ti-headset" aria-hidden="true"></i> Support</span>
+      </div>
+
+      <button class="btn btn-primary btn-large" id="hcStart" type="button">
+        Start the health check <i class="ti ti-arrow-right" aria-hidden="true"></i>
+      </button>
+
+      <p class="hc-fine" style="margin-top:28px;max-width:620px">
+        Built for Denver small businesses and property managers by CLQ Technologies. This is an indicator, not an inspection.
+        What it does well is tell you which questions are worth asking out loud.
+      </p>
+    </div>
+  </section>
+
+  <!-- =============================================== PICK SECTOR ==== -->
+  <section class="hc-step hc-pick" id="hcPick" aria-labelledby="hcPickTitle">
+    <div class="hc-wrap">
+      <div class="tag">First question</div>
+      <h2 class="hc-q" id="hcPickTitle" style="font-size:24px">What kind of operation is this?</h2>
+      <p class="hc-help">The next twelve questions change based on your answer. A dental practice and a job site do not break in the same places.</p>
+
+      <div class="hc-pick-grid" id="hcPickGrid" role="group" aria-labelledby="hcPickTitle"></div>
+
+      <p class="hc-fine" style="max-width:620px">Pick the closest fit. Nothing here is stored until you ask for the written breakdown at the end.</p>
+    </div>
+  </section>
+
+  <!-- ================================================ QUESTIONS ==== -->
+  <section class="hc-step hc-quiz" id="hcQuiz" aria-labelledby="hcQText">
+    <div class="hc-wrap">
+      <div class="hc-track"><span class="hc-track-fill" id="hcBar"></span></div>
+
+      <div class="hc-meta">
+        <span class="hc-count" id="hcCount" aria-live="polite"></span>
+        <span class="hc-cat-label" id="hcCatLabel"></span>
+      </div>
+
+      <h2 class="hc-q" id="hcQText"></h2>
+      <p class="hc-help" id="hcQHelp"></p>
+
+      <div class="hc-opts" id="hcOpts" role="group" aria-labelledby="hcQText"></div>
+
+      <div class="hc-runner-foot">
+        <button class="hc-back" id="hcBack" type="button"><i class="ti ti-arrow-left" aria-hidden="true"></i> Back</button>
+        <span class="hc-hint">Tip: press 1 to 4 on your keyboard</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================== SCORE ==== -->
+  <section class="hc-step hc-score" id="hcScore" aria-labelledby="hcVerdict0">
+    <div class="hc-wrap">
+      <div class="tag">Your score</div>
+
+      <div class="hc-dial-row">
+        <div class="hc-dial">
+          <svg viewBox="0 0 180 180" role="img" aria-labelledby="hcDialTitle0">
+            <title id="hcDialTitle0">Overall health score</title>
+            <circle cx="90" cy="90" r="76" fill="none" stroke="#e7f0fa" stroke-width="13"></circle>
+            <circle id="hcRing0" cx="90" cy="90" r="76" fill="none" stroke="#2b9bff" stroke-width="13"
+                    stroke-linecap="round" stroke-dasharray="478" stroke-dashoffset="478"
+                    style="transition: stroke-dashoffset 1s cubic-bezier(.2,.7,.3,1), stroke .4s ease"></circle>
+          </svg>
+          <div class="hc-dial-val">
+            <span class="hc-num" id="hcNum0">0</span>
+            <span class="hc-of">out of 100</span>
+          </div>
+        </div>
+        <div class="hc-verdict">
+          <h2 id="hcVerdict0"></h2>
+          <p id="hcVerdictSub0"></p>
+        </div>
+      </div>
+
+      <div class="hc-panel">
+        <h3>Where should the full breakdown go?</h3>
+        <p class="hc-fine" style="margin-bottom:20px">
+          The category by category report opens on this screen straight away. A copy goes to your inbox so you can forward it to whoever signs off on this.
+        </p>
+
+        <form id="hcLead" novalidate>
+          <div class="hc-field">
+            <label for="hcCompany">Business or property name</label>
+            <input id="hcCompany" name="company" required autocomplete="organization">
+          </div>
+
+          <div class="hc-row2">
+            <div class="hc-field">
+              <label for="hcStaff">How many people work there</label>
+              <select id="hcStaff" name="staff" required>
+                <option value="">Choose one</option>
+                <option value="under10">Fewer than 10</option>
+                <option value="10-15">10 to 15</option>
+                <option value="16-22">16 to 22</option>
+                <option value="23-30">23 to 30</option>
+                <option value="31plus">More than 30</option>
+              </select>
+            </div>
+            <div class="hc-field">
+              <label for="hcSector">What kind of business</label>
+              <select id="hcSector" name="sector" required>
+                <option value="">Choose one</option>
+                <option>Property management</option>
+                <option>Real estate brokerage</option>
+                <option>Medical or dental</option>
+                <option>Law firm</option>
+                <option>Accounting or financial</option>
+                <option>Retail or restaurant</option>
+                <option>Construction or trades</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="hc-row2">
+            <div class="hc-field">
+              <label for="hcName">Your name</label>
+              <input id="hcName" name="name" required autocomplete="name">
+            </div>
+            <div class="hc-field">
+              <label for="hcPhone">Phone</label>
+              <input id="hcPhone" name="phone" type="tel" autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="hc-field">
+            <label for="hcEmail">Work email</label>
+            <input id="hcEmail" name="email" type="email" required autocomplete="email">
+          </div>
+
+          <!-- honeypot, hidden from people, catches bots -->
+          <div class="hc-hp" aria-hidden="true">
+            <label for="hcWebsite">Website</label>
+            <input id="hcWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="btn btn-primary btn-large" type="submit" id="hcLeadBtn">
+            Show my breakdown <i class="ti ti-arrow-right" aria-hidden="true"></i>
+          </button>
+
+          <p class="hc-fine" style="margin-top:16px">
+            Your answers go to Jaheem at CLQ Technologies and nowhere else. No list, no reselling, one follow up at most.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================== REPORT ==== -->
+  <section class="hc-step hc-report" id="hcReport" aria-labelledby="hcVerdict">
+    <div class="hc-wrap">
+      <div class="tag" id="hcReportFor">Your business</div>
+
+      <div class="hc-dial-row">
+        <div class="hc-dial">
+          <svg viewBox="0 0 180 180" role="img" aria-labelledby="hcDialTitle">
+            <title id="hcDialTitle">Health score, today and projected</title>
+            <circle cx="90" cy="90" r="76" fill="none" stroke="#e7f0fa" stroke-width="13"></circle>
+            <circle id="hcRingGhost" cx="90" cy="90" r="76" fill="none" stroke="rgba(43,155,255,.22)" stroke-width="13"
+                    stroke-linecap="round" stroke-dasharray="478" stroke-dashoffset="478"
+                    style="transition: stroke-dashoffset .6s ease"></circle>
+            <circle id="hcRing" cx="90" cy="90" r="76" fill="none" stroke="#2b9bff" stroke-width="13"
+                    stroke-linecap="round" stroke-dasharray="478" stroke-dashoffset="478"
+                    style="transition: stroke-dashoffset .7s cubic-bezier(.2,.7,.3,1), stroke .4s ease"></circle>
+          </svg>
+          <div class="hc-dial-val">
+            <span class="hc-num" id="hcNum">0</span>
+            <span class="hc-of" id="hcNumOf">out of 100</span>
+          </div>
+        </div>
+        <div class="hc-verdict">
+          <h2 id="hcVerdict"></h2>
+          <p id="hcVerdictSub"></p>
+          <div class="hc-delta is-neutral" id="hcDelta">Today, before any work</div>
+        </div>
+      </div>
+
+      <div class="hc-sub-head">
+        <h3>What changes if you fix it</h3>
+        <p class="hc-fine">Tap a level. The score and the bars move to show what that work would change. Tap it again to drop back to today.</p>
+      </div>
+
+      <div class="hc-tiers" id="hcTiers" role="group" aria-label="Service levels"></div>
+      <div class="hc-panel" id="hcTierPanel" hidden></div>
+
+      <div class="hc-sub-head">
+        <h3>Category by category</h3>
+        <p class="hc-fine">Solid bar is today. The striped bar behind it is where the selected level would put you.</p>
+      </div>
+      <div class="hc-cats" id="hcCats"></div>
+
+      <div class="hc-cta">
+        <h2>Want a second set of eyes on this?</h2>
+        <p>This score comes from twelve questions you answered from memory. A walk through the building takes about an hour and turns the guesses into facts, in writing, with the fix and the cost next to each one.</p>
+        <p>The diagnostic is credited in full toward the install if you move forward, and it is free if we do not find three or more real issues.</p>
+        <p class="hc-ask">Open to that?</p>
+        <div class="hc-cta-actions">
+          <a href="https://square.link/u/757MCDiY" target="_blank" rel="noopener" class="btn btn-primary btn-large">
+            <i class="ti ti-calendar-check" aria-hidden="true"></i> Book the diagnostic
+          </a>
+          <a href="tel:7205990121" class="btn btn-outline btn-large"><i class="ti ti-phone" aria-hidden="true"></i> 720-599-0121</a>
+          <a id="hcMailto" href="mailto:support@clqbackoffice.com" class="btn btn-outline btn-large"><i class="ti ti-mail" aria-hidden="true"></i> Email the results</a>
+        </div>
+        <p class="hc-creds">Jaheem Colquhoun-Laird, CLQ Technologies. Denver and the surrounding area. OSHA 10 certified, Lenovo certified technician, background checked, licensed and insured.</p>
+      </div>
+
+      <div class="hc-report-foot">
+        <button class="btn btn-outline" type="button" id="hcPrint"><i class="ti ti-printer" aria-hidden="true"></i> Save as PDF</button>
+        <button class="btn btn-outline" type="button" id="hcRestart"><i class="ti ti-refresh" aria-hidden="true"></i> Start over</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html#top" class="brand footer-brand">
+        <img src="assets/logo-header-dark.png" alt="CLQ Technologies" class="brand-mark-full">
+      </a>
+      <p class="footer-tagline">Enterprise IT &amp; Network Security for Small Business</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html#value">Why CLQ</a>
+      <a href="index.html#work">Our Work</a>
+      <a href="index.html#process">How It Works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#about">About</a>
+    </div>
+    <div class="footer-contact">
+      <div><i class="ti ti-phone" aria-hidden="true"></i> <a href="tel:7205990121">720-599-0121</a></div>
+      <div><i class="ti ti-mail" aria-hidden="true"></i> <a href="mailto:support@clqbackoffice.com">support@clqbackoffice.com</a></div>
+      <div><i class="ti ti-map-pin" aria-hidden="true"></i> Denver &amp; the surrounding area</div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>&copy; <span id="year"></span> CLQ Technologies. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =====================================================================
+     CONFIG
+     Paste the n8n Production Webhook URL between the quotes.
+     Leave it empty and the page still works end to end: the report shows
+     and the JSON payload is logged to the browser console instead.
+     ===================================================================== */
+  var WEBHOOK_URL = '';
+  /* ===================================================================== */
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ------------------------------------------------ scoring model ---- */
+  var CATS = {
+    net:  { name: 'Network and Wi-Fi',  icon: 'ti-router',      weight: 20 },
+    cam:  { name: 'Cameras',            icon: 'ti-device-cctv', weight: 20 },
+    door: { name: 'Access and keys',    icon: 'ti-key',         weight: 15 },
+    data: { name: 'Files and backup',   icon: 'ti-database',    weight: 25 },
+    supp: { name: 'Help when it breaks',icon: 'ti-headset',     weight: 20 }
+  };
+
+  /* --------------------------------------------------------- sectors --
+     The twelve questions below are the spine. Each sector swaps four of
+     them for the version that actually bites in that vertical, and the
+     rest carry over unchanged so the scoring model stays identical.
+     Swap keys are indexes into Q.                                        */
+  var SECTORS = [
+    { id: 'pm', label: 'Property management', icon: 'ti-building-community', swaps: {
+        0: { t: 'A tenant emails at 4pm saying the Wi-Fi in the common area is out again. What happens next?',
+             h: 'Think about the last time it actually happened, not how you would like it to go.',
+             o: [ { t: 'We already knew. Something alerted us first', s: 100 },
+                  { t: 'Somebody goes and looks at it that afternoon', s: 55 },
+                  { t: 'It joins the list and gets sorted eventually', s: 15 },
+                  { t: 'Different buildings, different answers', s: 30, u: true } ] },
+        3: { t: 'How far back does footage go across your buildings?',
+             h: 'Move-out disputes, slip and falls and package claims all surface two or three weeks after the fact.',
+             o: [ { t: '30 days or more at every property', s: 100 },
+                  { t: 'About two weeks', s: 65 },
+                  { t: 'A few days, and it varies by building', s: 30 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        7: { t: 'Where do leases, tenant applications and owner statements live?',
+             h: 'These files carry social security numbers, bank details and signatures. Colorado requires you to notify people if they walk.',
+             o: [ { t: 'One managed system, and only the right people can open it', s: 100 },
+                  { t: 'A shared drive anybody in the office can open', s: 40 },
+                  { t: 'Spread across desktops, email and personal accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        10:{ t: 'A door reader or a camera goes down at one of your properties on a Monday. Who do you call?',
+             h: 'Be honest about this one. Most portfolios answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'Whichever maintenance tech is free', s: 20 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 're', label: 'Real estate brokerage', icon: 'ti-home-2', swaps: {
+        0: { t: 'Your agents are in and out all day on their own laptops and phones. What are they connecting to?',
+             h: 'Personal devices on the office network is the normal answer. The question is whether anything separates them from your files.',
+             o: [ { t: 'A separate network, kept away from anything sensitive', s: 100 },
+                  { t: 'The office Wi-Fi, same as everyone', s: 45 },
+                  { t: 'Whatever they can find, including the guest password', s: 20 },
+                  { t: 'Not sure', s: 25, u: true } ] },
+        7: { t: 'Where do client files, contracts and wire instructions live?',
+             h: 'Wire fraud costs the industry north of $400 million a year and it almost always starts inside a compromised email account.',
+             o: [ { t: 'One managed system, and only the right people can open it', s: 100 },
+                  { t: 'A shared drive anybody in the office can open', s: 40 },
+                  { t: 'Agent inboxes and personal cloud accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        9: { t: 'Does signing into work email need a code from a phone?',
+             h: 'The single cheapest thing that stops an agent inbox being taken over and used to send a buyer new wire instructions.',
+             o: [ { t: 'Yes, required for every agent', s: 100 },
+                  { t: 'Some people have it, it is not enforced', s: 50 },
+                  { t: 'No', s: 15 },
+                  { t: 'Not sure', s: 25, u: true } ] },
+        10:{ t: 'It is Friday afternoon, a closing is pending and the office network goes down. Who do you call?',
+             h: 'Be honest about this one. Most brokerages answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'Whichever agent is good with computers', s: 20 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'med', label: 'Medical or dental', icon: 'ti-stethoscope', swaps: {
+        0: { t: 'Front desk, operatories and imaging all share the network. What happens at 9am when everyone logs on?',
+             h: 'Think about a full schedule, not a quiet Tuesday afternoon.',
+             o: [ { t: 'Nothing. Images and charts load the same all day', s: 100 },
+                  { t: 'It slows down and people wait on images', s: 55 },
+                  { t: 'It is a known problem and staff work around it', s: 15 },
+                  { t: 'Not sure', s: 30, u: true } ] },
+        7: { t: 'Where does patient information live?',
+             h: 'HIPAA penalties start around $100 per violation and rise fast. The rule does not care whether the exposure was an accident.',
+             o: [ { t: 'One managed system with access limited by role', s: 100 },
+                  { t: 'A shared drive anybody on staff can open', s: 40 },
+                  { t: 'Spread across desktops, email and personal accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        9: { t: 'Does signing into work email need a code from a phone?',
+             h: 'Email is where referrals, images and insurance detail move. It is also the most common way a practice gets breached.',
+             o: [ { t: 'Yes, required for everyone', s: 100 },
+                  { t: 'Some people have it, it is not enforced', s: 50 },
+                  { t: 'No', s: 15 },
+                  { t: 'Not sure', s: 25, u: true } ] },
+        10:{ t: 'Practice management goes down at 8am with a full schedule. Who do you call?',
+             h: 'Be honest about this one. Most practices answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'The software vendor, and we wait', s: 25 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'law', label: 'Law firm', icon: 'ti-gavel', swaps: {
+        0: { t: 'A deposition or a client video call is running in the conference room. What happens to the connection?',
+             h: 'Think about the last time that room was actually in use, not the last time you tested it alone.',
+             o: [ { t: 'Nothing. It just works', s: 100 },
+                  { t: 'It gets choppy once a few people are in there', s: 55 },
+                  { t: 'That room is a known problem and we work around it', s: 15 },
+                  { t: 'I am not in there enough to say', s: 30, u: true } ] },
+        7: { t: 'Where do client files and privileged communications live?',
+             h: 'Competence with technology sits under your duty of care. That obligation is on the firm, not on a vendor.',
+             o: [ { t: 'One managed system with access limited by matter', s: 100 },
+                  { t: 'A shared drive anybody at the firm can open', s: 40 },
+                  { t: 'Spread across desktops, email and personal accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        5: { t: 'Could an associate or paralegal who left last year still get into the file system?',
+             h: 'Fobs, door codes, alarm codes and their old login all count. Any one of them is a yes.',
+             o: [ { t: 'No. Everything gets shut off the same week', s: 100 },
+                  { t: 'Doors are handled, the accounts probably are not', s: 45 },
+                  { t: 'Probably, nobody actually checks', s: 18 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        10:{ t: 'Something breaks the morning of a filing deadline. Who do you call?',
+             h: 'Be honest about this one. Most firms answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'Whoever at the firm is free that day', s: 20 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'acct', label: 'Accounting or financial', icon: 'ti-calculator', swaps: {
+        0: { t: 'It is filing season, everyone is in, and the whole office is pulling files at once. What happens?',
+             h: 'Judge it by your busiest week, not by a slow one in July.',
+             o: [ { t: 'Nothing. It holds up under load', s: 100 },
+                  { t: 'It crawls and people wait on files', s: 55 },
+                  { t: 'It is a known problem and we plan around it', s: 15 },
+                  { t: 'Not sure', s: 30, u: true } ] },
+        7: { t: 'Where do client tax records, W2s and bank details live?',
+             h: 'This is the exact data ransomware crews shop for, and they time it for filing season on purpose.',
+             o: [ { t: 'One managed system with access limited by role', s: 100 },
+                  { t: 'A shared drive anybody in the office can open', s: 40 },
+                  { t: 'Spread across desktops, email and personal accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        8: { t: 'Has anyone pulled a client file back off your backup in the last year to prove it works?',
+             h: 'A backup you have never restored from is a theory. In February that theory gets tested for you.',
+             o: [ { t: 'Yes. We have actually restored something', s: 100 },
+                  { t: 'There is a backup, nobody has ever tested it', s: 42 },
+                  { t: 'I do not think we have one', s: 10 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        10:{ t: 'It is March, the filing software stops working, and the phones are ringing. Who do you call?',
+             h: 'Be honest about this one. Most firms answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'Whoever in the office is free that day', s: 20 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'retail', label: 'Retail or restaurant', icon: 'ti-shopping-bag', swaps: {
+        0: { t: 'It is your busiest hour and the card reader stops talking to the network. What happens?',
+             h: 'Every minute of this is revenue walking out, so answer with what really happens at peak.',
+             o: [ { t: 'It does not. The network holds at peak', s: 100 },
+                  { t: 'It hiccups and we retry the transaction', s: 55 },
+                  { t: 'It happens often enough that staff have a workaround', s: 15 },
+                  { t: 'Not sure', s: 30, u: true } ] },
+        3: { t: 'How far back does your footage go?',
+             h: 'Chargebacks, slip and falls and shrink questions all surface weeks after the day in question.',
+             o: [ { t: '30 days or more', s: 100 },
+                  { t: 'About two weeks', s: 65 },
+                  { t: 'A few days at most', s: 30 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        7: { t: 'Where does card data and customer information live?',
+             h: 'The moment you take cards, PCI applies, and your processor will eventually ask you to prove it.',
+             o: [ { t: 'The POS handles it, and nothing sensitive sits loose', s: 100 },
+                  { t: 'A shared drive anybody on shift can open', s: 40 },
+                  { t: 'Spread across the back office PC, email and phones', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        10:{ t: 'The POS goes down mid shift with a line at the counter. Who do you call?',
+             h: 'Be honest about this one. Most operators answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'The POS vendor, and we wait on hold', s: 25 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'const', label: 'Construction or trades', icon: 'ti-tools', swaps: {
+        0: { t: 'Crew tablets, plan sets and job site cameras. How do they get online?',
+             h: 'Count the trailer, the yard and the office. The weakest one is the honest answer.',
+             o: [ { t: 'A managed connection we set up and monitor', s: 100 },
+                  { t: 'A hotspot or whatever the site has that week', s: 45 },
+                  { t: 'Crew personal phones, and we hope', s: 18 },
+                  { t: 'Not sure', s: 25, u: true } ] },
+        3: { t: 'How far back does job site footage go?',
+             h: 'Tool theft, damage claims and safety disputes all surface weeks after the fact.',
+             o: [ { t: '30 days or more', s: 100 },
+                  { t: 'About two weeks', s: 65 },
+                  { t: 'A few days at most', s: 30 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        7: { t: 'Where do plans, contracts, change orders and payroll live?',
+             h: 'A change order you cannot produce is a change order you eat.',
+             o: [ { t: 'One managed system, and only the right people can open it', s: 100 },
+                  { t: 'A shared drive anybody in the office can open', s: 40 },
+                  { t: 'Spread across trucks, phones, email and personal accounts', s: 15 },
+                  { t: 'Not sure', s: 20, u: true } ] },
+        10:{ t: 'A site camera or the trailer connection drops on a pour day. Who do you call?',
+             h: 'Be honest about this one. Most contractors answer with a name, not a company.',
+             o: [ { t: 'A company we are under contract with', s: 100 },
+                  { t: 'A guy we call when we need him', s: 48 },
+                  { t: 'Whichever foreman is handy', s: 20 },
+                  { t: 'We figure it out ourselves', s: 10 } ] } } },
+
+    { id: 'other', label: 'Something else', icon: 'ti-building-store', swaps: {} }
+  ];
+
+  var Q = [
+    { c: 'net',
+      t: 'When the conference room fills up for a video call, what actually happens?',
+      h: 'Think about the last time that room was full, not the last time you tested it alone.',
+      o: [
+        { t: 'Nothing. It just works',                       s: 100 },
+        { t: 'It gets choppy once a few people are in there', s: 55  },
+        { t: 'That room is a known problem and we work around it', s: 15 },
+        { t: 'I am not in there enough to say',              s: 30, u: true }
+      ] },
+
+    { c: 'net',
+      t: 'Are guests and staff on the same Wi-Fi?',
+      h: 'One password for everybody means a visitor laptop sits on the same network as your files.',
+      o: [
+        { t: 'No. Guests have their own separate network',   s: 100 },
+        { t: 'There is a guest network, but staff use it too', s: 45 },
+        { t: 'Everybody is on the same one',                 s: 20  },
+        { t: 'Not sure',                                     s: 25, u: true }
+      ] },
+
+    { c: 'cam',
+      t: 'Something happens in the parking lot at 4pm. How long until you have the clip?',
+      h: 'Not whether a camera is pointed there. Whether you personally could pull the footage.',
+      o: [
+        { t: 'Minutes, from my phone',                       s: 100 },
+        { t: 'An hour or so once I sit down with it',        s: 60  },
+        { t: 'I would have to call somebody else',           s: 25  },
+        { t: 'We have no cameras, or they do not record',    s: 5   }
+      ] },
+
+    { c: 'cam',
+      t: 'How far back does your footage go?',
+      h: 'Disputes, claims and insurance questions usually surface two or three weeks after the fact.',
+      o: [
+        { t: '30 days or more',                              s: 100 },
+        { t: 'About two weeks',                              s: 65  },
+        { t: 'A few days at most',                           s: 30  },
+        { t: 'Not sure',                                     s: 20, u: true }
+      ] },
+
+    { c: 'cam',
+      t: 'If a camera stopped recording last Tuesday, when would you find out?',
+      h: 'Camera systems fail quietly. The light stays on and the recording is simply gone.',
+      o: [
+        { t: 'Right away. Somebody gets an alert',           s: 100 },
+        { t: 'Whenever we next go looking for footage',      s: 32  },
+        { t: 'Honestly, we probably would not',              s: 12  },
+        { t: 'Not sure',                                     s: 20, u: true }
+      ] },
+
+    { c: 'door',
+      t: 'Could somebody who left last year still get in today?',
+      h: 'Fobs, door codes, alarm codes and their old login all count. Any one of them is a yes.',
+      o: [
+        { t: 'No. Everything gets shut off the same week',   s: 100 },
+        { t: 'Doors are handled, the accounts probably are not', s: 45 },
+        { t: 'Probably, nobody actually checks',             s: 18  },
+        { t: 'Not sure',                                     s: 20, u: true }
+      ] },
+
+    { c: 'door',
+      t: 'Could you hand me a current list of who holds a key, fob or code?',
+      h: 'A list that exists today, not one somebody could rebuild by walking around asking.',
+      o: [
+        { t: 'Yes, and it is current',                       s: 100 },
+        { t: 'There is a list, it has drifted',              s: 45  },
+        { t: 'We would have to reconstruct it',              s: 20  },
+        { t: 'There is no list',                             s: 10  }
+      ] },
+
+    { c: 'data',
+      t: 'Where do the sensitive files live? Leases, client records, payroll, card data.',
+      h: 'The files you would legally have to tell people about if they walked out the door.',
+      o: [
+        { t: 'One managed system, and only the right people can open it', s: 100 },
+        { t: 'A shared drive anybody in the office can open', s: 40 },
+        { t: 'Spread across desktops, email and personal accounts', s: 15 },
+        { t: 'Not sure',                                     s: 20, u: true }
+      ] },
+
+    { c: 'data',
+      t: 'Has anyone pulled a file back off your backup in the last year to prove it works?',
+      h: 'Having a backup and having a backup that restores are two different things.',
+      o: [
+        { t: 'Yes. We have actually restored something',     s: 100 },
+        { t: 'There is a backup, nobody has ever tested it', s: 42  },
+        { t: 'I do not think we have one',                   s: 10  },
+        { t: 'Not sure',                                     s: 20, u: true }
+      ] },
+
+    { c: 'data',
+      t: 'Does signing into work email need a code from a phone?',
+      h: 'The single cheapest thing that stops an email account being taken over and used to invoice your clients.',
+      o: [
+        { t: 'Yes, required for everyone',                   s: 100 },
+        { t: 'Some people have it, it is not enforced',      s: 50  },
+        { t: 'No',                                           s: 15  },
+        { t: 'Not sure',                                     s: 25, u: true }
+      ] },
+
+    { c: 'supp',
+      t: 'Something breaks at 9am on a Monday. Who do you call?',
+      h: 'Be honest about this one. Most offices answer with a name, not a company.',
+      o: [
+        { t: 'A company we are under contract with',         s: 100 },
+        { t: 'A guy we call when we need him',               s: 48  },
+        { t: 'Whoever on staff is free that day',            s: 20  },
+        { t: 'We figure it out ourselves',                   s: 10  }
+      ] },
+
+    { c: 'supp',
+      t: 'And how long until somebody is actually looking at it?',
+      h: 'From the moment you pick up the phone, not from when they finally walk in.',
+      o: [
+        { t: 'Same day, every time',                         s: 100 },
+        { t: 'A day or two',                                 s: 52  },
+        { t: 'It varies, and we plan around that',           s: 20  },
+        { t: 'Not sure',                                     s: 30, u: true }
+      ] }
+  ];
+
+  /* ---------------------------------------------------- service levels --
+     Tiers mirror the pricing section on the main site. Employee bands and
+     inclusions match index.html. No prices here on purpose: the number gets
+     stated once, by Jaheem, on the call.
+     "floors" = the minimum each category is lifted to at that level.        */
+  var TIERS = [
+    { id: 'diag', name: 'Diagnostic', sub: 'Find out for certain',
+      unknowns: true, floors: {},
+      body: 'A diagnostic does not change the building, it changes what you know about it. Every not sure above becomes a yes or a no, in writing, with the fix and the cost next to it. Credited in full toward the install if you go ahead.',
+      bullets: [
+        'Full audit of network, security posture and infrastructure gaps',
+        'Findings rated red, amber or green in plain language',
+        'A written action plan, most urgent item first',
+        'Free if we do not find three or more actionable issues'
+      ] },
+
+    { id: 'foundation', name: 'Foundation', sub: '10 to 15 employees',
+      floors: { net: 92, door: 85, data: 80, supp: 92 },
+      body: 'A managed router, one or two access points, guest traffic split off from staff, and somebody watching it every month. The office stops being a pile of gear that happens to work and starts being one system.',
+      bullets: [
+        'Managed router (UDM) and 1 to 2 access points',
+        'Guest and staff traffic properly separated',
+        'Basic firewall rules and remote monitoring',
+        'Patching and backup checks on a schedule',
+        'One number to call when it breaks'
+      ] },
+
+    { id: 'command', name: 'Command', sub: '16 to 22 employees',
+      floors: { net: 100, cam: 88, door: 94, data: 92, supp: 100 },
+      body: 'The common choice for an office running cameras and doors alongside the network. Everything in Foundation, plus VLAN segmentation, threat detection, and the camera and access side brought under the same dashboard and the same alerting.',
+      bullets: [
+        'Everything in Foundation',
+        'UniFi managed switch and VLAN setup (staff, IoT, guest)',
+        'Traffic visibility dashboard and active threat detection',
+        'VPN access for remote and travelling staff',
+        'Cameras and door readers on one managed system, offline alerts on'
+      ] },
+
+    { id: 'fullstack', name: 'Full Stack', sub: '23 to 30 employees',
+      floors: { net: 100, cam: 100, door: 100, data: 100, supp: 100 },
+      body: 'For a larger office or a property carrying several buildings. Nothing on the list above stays open.',
+      bullets: [
+        'Everything in Command',
+        'Full switch stack and advanced firewall policies',
+        'IDS and IPS active threat prevention',
+        'Full site survey, no blind entries and no dead zones',
+        'Quarterly onsite review of the whole property'
+      ] }
+  ];
+
+  /* Active question list. Rebuilt the moment a sector is picked. */
+  var QL = Q.slice();
+  var sector = SECTORS[SECTORS.length - 1];
+
+  function sectorById(id) {
+    for (var i = 0; i < SECTORS.length; i++) if (SECTORS[i].id === id) return SECTORS[i];
+    return SECTORS[SECTORS.length - 1];
+  }
+
+  function buildQuestions(sec) {
+    var out = [];
+    for (var i = 0; i < Q.length; i++) {
+      var sw = sec.swaps[i];
+      out.push(sw ? { c: Q[i].c, t: sw.t, h: sw.h, o: sw.o || Q[i].o } : Q[i]);
+    }
+    return out;
+  }
+
+  var NOTES = {
+    net: {
+      g: 'Solid. People get their work done without thinking about the network, which is the whole point.',
+      a: 'It works right up until it matters. The conference room and the far corner are where this shows up first.',
+      r: 'This is costing your team time every single week, and they have quietly stopped reporting it.'
+    },
+    cam: {
+      g: 'You could actually produce footage if somebody asked you for it tomorrow.',
+      a: 'The cameras exist. Whether they are recording what you need, for as long as you need it, is still an open question.',
+      r: 'Treat the cameras as decoration until somebody proves otherwise. That is the honest risk position.'
+    },
+    door: {
+      g: 'You know exactly who can get in. That is rarer than it sounds.',
+      a: 'The list has drifted. Nobody did anything wrong, it is just that keeping it current is nobody specific job.',
+      r: 'People who left can still get in. This is the fastest and cheapest thing on the whole list to fix.'
+    },
+    data: {
+      g: 'Files sit somewhere known, the right people can open them, and the backup has been proven.',
+      a: 'There is a backup and there is some protection. Neither one has been tested recently enough to lean on.',
+      r: 'An untested backup is a story you tell yourself. This is the category that ends small businesses.'
+    },
+    supp: {
+      g: 'Somebody owns this and picks up the phone. Problems have an end time.',
+      a: 'You have a person. What you do not have is a promise about how fast that person shows up.',
+      r: 'Every problem starts from zero and takes as long as it takes. That is the real cost here.'
+    }
+  };
+
+  var VERDICT = {
+    g: ['In good shape',
+        'Better than most offices your size. A couple of loose ends, nothing that should be keeping you up at night.'],
+    a: ['Some real gaps',
+        'Normal for a business with no full time IT. Nothing is on fire today. One or two of these will be the reason for a very bad afternoon later this year.'],
+    r: ['Needs attention',
+        'Something on this list has been an open door for a while. The good news is that the first fixes are the cheap ones.']
+  };
+
+  /* ------------------------------------------------------------ state -- */
+  var idx = 0;
+  var answers = [];
+  var lead = {};
+  var activeTier = null;
+  var RING_C = 2 * Math.PI * 76;
+
+  /* ------------------------------------------------------------ utils -- */
+  function esc(str) {
+    return String(str).replace(/[&<>"']/g, function (ch) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+    });
+  }
+  function band(score) { return score >= 80 ? 'g' : score >= 55 ? 'a' : 'r'; }
+  function colorOf(b) { return b === 'g' ? '#4dbb6a' : b === 'a' ? '#e8a020' : '#e0533f'; }
+
+  function show(id) {
+    var steps = document.querySelectorAll('.hc-step');
+    for (var i = 0; i < steps.length; i++) steps[i].classList.remove('is-on');
+    $(id).classList.add('is-on');
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  function track(event, data) {
+    window.dataLayer = window.dataLayer || [];
+    var payload = { event: event };
+    for (var k in data) if (Object.prototype.hasOwnProperty.call(data, k)) payload[k] = data[k];
+    window.dataLayer.push(payload);
+  }
+
+  /* -------------------------------------------------------- questions -- */
+  function renderQuestion() {
+    var q = QL[idx];
+    $('hcBar').style.width = (idx / QL.length * 100) + '%';
+    $('hcCount').textContent = 'Question ' + (idx + 1) + ' of ' + QL.length;
+    $('hcCatLabel').innerHTML = '<i class="ti ' + CATS[q.c].icon + '" aria-hidden="true"></i>' + esc(CATS[q.c].name);
+    $('hcQText').textContent = q.t;
+    $('hcQHelp').textContent = q.h;
+
+    var box = $('hcOpts');
+    box.innerHTML = '';
+    q.o.forEach(function (opt, n) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'hc-opt' + (answers[idx] && answers[idx].n === n ? ' is-sel' : '');
+      b.setAttribute('aria-pressed', answers[idx] && answers[idx].n === n ? 'true' : 'false');
+      b.innerHTML = '<span class="hc-key" aria-hidden="true">' + (n + 1) + '</span><span>' + esc(opt.t) + '</span>';
+      b.addEventListener('click', function () { choose(n); });
+      box.appendChild(b);
+    });
+
+    var first = box.querySelector('.hc-opt');
+    if (first) first.focus({ preventScroll: true });
+  }
+
+  function choose(n) {
+    var q = QL[idx];
+    answers[idx] = { n: n, text: q.o[n].t, score: q.o[n].s, cat: q.c, unknown: !!q.o[n].u };
+
+    if (idx < QL.length - 1) {
+      idx++;
+      setTimeout(renderQuestion, 120);
+    } else {
+      $('hcBar').style.width = '100%';
+      setTimeout(reveal, 180);
+    }
+  }
+
+  function goBack() {
+    if (idx > 0) { idx--; renderQuestion(); }
+    else { show('hcPick'); focusPick(); }
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (!$('hcQuiz').classList.contains('is-on')) return;
+    var q = QL[idx];
+    var n = parseInt(e.key, 10);
+    if (n >= 1 && n <= q.o.length) { e.preventDefault(); choose(n - 1); }
+    else if (e.key === 'Backspace' && e.target.tagName !== 'INPUT') { e.preventDefault(); goBack(); }
+  });
+
+  /* ---------------------------------------------------------- scoring -- */
+  function catScores(liftUnknowns) {
+    var out = {};
+    for (var k in CATS) {
+      var sum = 0, count = 0;
+      for (var i = 0; i < answers.length; i++) {
+        if (!answers[i] || answers[i].cat !== k) continue;
+        var s = answers[i].score;
+        if (liftUnknowns && answers[i].unknown) s = Math.max(s, 60);
+        sum += s; count++;
+      }
+      out[k] = count ? Math.round(sum / count) : 0;
+    }
+    return out;
+  }
+
+  function overall(cs) {
+    var total = 0, weight = 0;
+    for (var k in CATS) { total += cs[k] * CATS[k].weight; weight += CATS[k].weight; }
+    return Math.round(total / weight);
+  }
+
+  function setRing(ringEl, numEl, score) {
+    ringEl.style.strokeDasharray = RING_C;
+    ringEl.style.strokeDashoffset = RING_C - (RING_C * score / 100);
+    ringEl.style.stroke = colorOf(band(score));
+
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      numEl.textContent = score;
+      numEl.style.color = colorOf(band(score));
+      return;
+    }
+    var cur = 0;
+    var stepSize = Math.max(1, Math.round(score / 28));
+    clearInterval(numEl._timer);
+    numEl.style.color = colorOf(band(score));
+    numEl._timer = setInterval(function () {
+      cur += stepSize;
+      if (cur >= score) { cur = score; clearInterval(numEl._timer); }
+      numEl.textContent = cur;
+    }, 26);
+  }
+
+  function reveal() {
+    var base = overall(catScores(false));
+    show('hcScore');
+    track('health_check_completed', { hc_score: base });
+    setTimeout(function () {
+      setRing($('hcRing0'), $('hcNum0'), base);
+      var b = band(base);
+      $('hcVerdict0').textContent = VERDICT[b][0];
+      $('hcVerdictSub0').textContent = VERDICT[b][1];
+    }, 120);
+  }
+
+  /* ------------------------------------------------------------- lead -- */
+  function focusPick() {
+    var first = $('hcPickGrid').querySelector('.hc-pick-btn');
+    if (first) first.focus({ preventScroll: true });
+  }
+
+  function startQuiz(id) {
+    sector = sectorById(id);
+    QL = buildQuestions(sector);
+    idx = 0; answers = [];
+
+    /* Carry the pick straight into the lead form so nobody answers it twice. */
+    var sel = $('hcSector');
+    for (var i = 0; i < sel.options.length; i++) {
+      if (sel.options[i].value === sector.label) { sel.selectedIndex = i; break; }
+    }
+
+    show('hcQuiz');
+    renderQuestion();
+    track('health_check_started', { hc_sector: sector.label });
+  }
+
+  function buildPicker() {
+    var grid = $('hcPickGrid');
+    grid.innerHTML = '';
+    SECTORS.forEach(function (sec) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'hc-pick-btn';
+      b.setAttribute('data-sector', sec.id);
+      b.innerHTML = '<i class="ti ' + sec.icon + '" aria-hidden="true"></i><span>' + esc(sec.label) + '</span>';
+      b.addEventListener('click', function () { startQuiz(sec.id); });
+      grid.appendChild(b);
+    });
+  }
+
+  function tierFor(staff) {
+    if (staff === 'under10' || staff === '10-15') return 'foundation';
+    if (staff === '16-22') return 'command';
+    return 'fullstack';
+  }
+
+  function submitLead(e) {
+    e.preventDefault();
+    var f = e.target;
+
+    if (f.website.value) return;              // honeypot tripped, silently stop
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+
+    lead = {
+      company: f.company.value.trim(),
+      staff:   f.staff.value,
+      sector:  f.sector.value,
+      name:    f.name.value.trim(),
+      email:   f.email.value.trim(),
+      phone:   f.phone.value.trim()
+    };
+
+    var cs = catScores(false);
+    var payload = {
+      source: 'website health check',
+      page: location.href,
+      sector_track: sector.label,
+      submitted_at: new Date().toISOString(),
+      lead: lead,
+      score: overall(cs),
+      band: band(overall(cs)),
+      categories: cs,
+      recommended_tier: tierName(tierFor(lead.staff)),
+      unknown_count: answers.filter(function (a) { return a.unknown; }).length,
+      answers: answers.map(function (a, n) {
+        return { question: QL[n].t, answer: a.text, category: CATS[QL[n].c].name, points: a.score };
+      })
+    };
+
+    $('hcLeadBtn').disabled = true;
+    $('hcLeadBtn').textContent = 'One moment';
+    track('health_check_lead', { hc_score: payload.score, hc_tier: payload.recommended_tier });
+
+    var done = function () { openReport(); };
+    if (WEBHOOK_URL) {
+      fetch(WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(done).catch(done);
+    } else {
+      console.log('CLQ health check payload', payload);
+      setTimeout(done, 250);
+    }
+  }
+
+  function tierName(id) {
+    for (var i = 0; i < TIERS.length; i++) if (TIERS[i].id === id) return TIERS[i].name;
+    return '';
+  }
+
+  /* ----------------------------------------------------------- report -- */
+  function openReport() {
+    show('hcReport');
+    $('hcReportFor').textContent = lead.company || 'Your business';
+    buildTiers();
+    paint(null);
+    buildMailto();
+  }
+
+  function buildMailto() {
+    var cs = catScores(false);
+    var lines = ['Health check result for ' + (lead.company || 'my business'), '',
+                 'Overall: ' + overall(cs) + ' out of 100', ''];
+    for (var k in CATS) lines.push(CATS[k].name + ': ' + cs[k]);
+    lines.push('', 'I would like to talk about the diagnostic.', '');
+    $('hcMailto').href = 'mailto:support@clqbackoffice.com'
+      + '?subject=' + encodeURIComponent('Health check result - ' + (lead.company || 'CLQ'))
+      + '&body=' + encodeURIComponent(lines.join('\n'));
+  }
+
+  function buildTiers() {
+    var rec = tierFor(lead.staff);
+    var box = $('hcTiers');
+    box.innerHTML = '';
+    TIERS.forEach(function (tier) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'hc-tier';
+      b.id = 'hcTier-' + tier.id;
+      b.setAttribute('aria-pressed', 'false');
+      b.innerHTML = '<span class="hc-tier-name">' + esc(tier.name)
+        + (tier.id === rec ? '<span class="hc-tier-flag">suggested</span>' : '')
+        + '</span><span class="hc-tier-sub">' + esc(tier.sub) + '</span>';
+      b.addEventListener('click', function () {
+        activeTier = (activeTier === tier.id) ? null : tier.id;
+        paint(activeTier);
+        if (activeTier) track('health_check_tier_view', { hc_tier: tier.name });
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function paint(tierId) {
+    var now = catScores(false);
+    var tier = null;
+    for (var i = 0; i < TIERS.length; i++) if (TIERS[i].id === tierId) tier = TIERS[i];
+
+    var proj = {};
+    for (var k in now) proj[k] = now[k];
+    if (tier) {
+      if (tier.unknowns) proj = catScores(true);
+      for (var f in tier.floors) proj[f] = Math.max(proj[f], tier.floors[f]);
+    }
+
+    var sNow = overall(now);
+    var sProj = overall(proj);
+
+    var btns = document.querySelectorAll('.hc-tier');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].classList.remove('is-sel');
+      btns[b].setAttribute('aria-pressed', 'false');
+    }
+    if (tier) {
+      $('hcTier-' + tier.id).classList.add('is-sel');
+      $('hcTier-' + tier.id).setAttribute('aria-pressed', 'true');
+    }
+
+    setRing($('hcRing'), $('hcNum'), sProj);
+    $('hcRingGhost').style.strokeDashoffset = RING_C - (RING_C * sNow / 100);
+    $('hcNumOf').textContent = !tier ? 'out of 100'
+      : tier.unknowns ? 'once the unknowns are answered' : 'projected score';
+
+    var bnd = band(sProj);
+    $('hcVerdict').textContent = tier ? 'With ' + tier.name : VERDICT[bnd][0];
+    $('hcVerdictSub').textContent = tier ? tier.body : VERDICT[bnd][1];
+
+    var delta = $('hcDelta');
+    var unknowns = answers.filter(function (a) { return a.unknown; }).length;
+    if (!tier) {
+      delta.className = 'hc-delta is-neutral';
+      delta.textContent = 'Today, before any work';
+    } else if (tier.unknowns) {
+      delta.className = 'hc-delta is-neutral';
+      delta.textContent = unknowns
+        ? 'Not a fix. It turns ' + unknowns + ' not sure ' + (unknowns === 1 ? 'answer' : 'answers') + ' into facts in writing'
+        : 'Same score, everything above confirmed in writing';
+    } else if (sProj > sNow) {
+      delta.className = 'hc-delta';
+      delta.textContent = 'Up ' + (sProj - sNow) + ' points from ' + sNow;
+    } else {
+      delta.className = 'hc-delta is-neutral';
+      delta.textContent = 'You are already there';
+    }
+
+    var panel = $('hcTierPanel');
+    if (tier) {
+      panel.hidden = false;
+      panel.innerHTML = '<h3>What ' + esc(tier.name) + ' covers</h3><ul>'
+        + tier.bullets.map(function (x) {
+            return '<li><i class="ti ti-check" aria-hidden="true"></i><span>' + esc(x) + '</span></li>';
+          }).join('')
+        + '</ul>';
+    } else {
+      panel.hidden = true;
+      panel.innerHTML = '';
+    }
+
+    var cats = $('hcCats');
+    cats.innerHTML = '';
+    for (var key in CATS) {
+      var nowBand = band(now[key]);
+      var projBand = band(proj[key]);
+      var label = projBand === 'g' ? 'Good' : projBand === 'a' ? 'Watch this' : 'Fix this';
+      var el = document.createElement('div');
+      el.className = 'hc-cat';
+      el.innerHTML =
+        '<div class="hc-cat-top">'
+        + '<span class="hc-cat-name"><i class="ti ' + CATS[key].icon + '" aria-hidden="true"></i>' + esc(CATS[key].name) + '</span>'
+        + '<span class="hc-pill ' + projBand + '">' + label + ' &middot; ' + proj[key] + '</span>'
+        + '</div>'
+        + '<div class="hc-bar">'
+        + '<span class="hc-bar-proj" style="width:' + proj[key] + '%"></span>'
+        + '<span class="hc-bar-now ' + nowBand + '" style="width:' + now[key] + '%"></span>'
+        + '</div>'
+        + '<p class="hc-cat-note">' + NOTES[key][nowBand] + '</p>';
+      cats.appendChild(el);
+    }
+  }
+
+  function restart() {
+    idx = 0; answers = []; lead = {}; activeTier = null;
+    sector = SECTORS[SECTORS.length - 1];
+    QL = Q.slice();
+    $('hcLead').reset();
+    $('hcLeadBtn').disabled = false;
+    $('hcLeadBtn').innerHTML = 'Show my breakdown <i class="ti ti-arrow-right" aria-hidden="true"></i>';
+    show('hcIntro');
+  }
+
+  /* ------------------------------------------------------------ wire -- */
+  buildPicker();
+  $('hcStart').addEventListener('click', function () {
+    show('hcPick');
+    focusPick();
+    track('health_check_opened', {});
+  });
+  $('hcBack').addEventListener('click', goBack);
+  $('hcLead').addEventListener('submit', submitLead);
+  $('hcPrint').addEventListener('click', function () { window.print(); });
+  $('hcRestart').addEventListener('click', restart);
+
+  /* footer year + mobile nav, same behaviour as the rest of the site */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

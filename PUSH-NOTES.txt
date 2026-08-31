@@ -1,0 +1,63 @@
+CLQ site update, 2026-08-31
+Drop these 7 files into the repo root, overwriting what is there, then commit and push.
+
+FILES
+  index.html        pricing section rebuilt, dash pauses cleared
+  style.css         single blue accent, bold headline utility, diagnostic chart styles
+  health-check.html sector picker added ahead of the 12 questions
+  services.html     stale pricing-table link fixed, dash pauses cleared
+  thank-you.html    dash pauses cleared
+  404.html          dash pauses cleared
+  sitemap.xml       homepage lastmod bumped
+
+WHAT CHANGED
+
+1. Pricing section, index.html #pricing
+   Every tier price, retainer price and monitoring price is gone. Nav anchor is
+   unchanged so nothing else breaks. The section now leads with the diagnostic
+   output, then asks for the conversation.
+   Headline: "First we map it. Then you see exactly what is broken."
+   Primary CTA: Talk to sales. Secondary CTA: the health check.
+   The three tiers and three monitoring plans still show, described by fit and
+   SLA instead of by number.
+
+2. Wi-Fi diagnostic chart
+   Inline SVG, not an image file, so it uses the site fonts and colors and stays
+   sharp at any size. Left side is a six room floor plan color coded green,
+   amber and red with two access points and their range. Right side is the seven
+   checks with a verdict on each. Labeled sample output so nobody reads it as
+   their own result. On phones it scrolls sideways instead of shrinking.
+
+3. Color
+   The site ran two accent families, blue and green, plus gradient text. Now one
+   blue accent everywhere. Green, amber and red survive only as status colors
+   inside the diagnostic chart, so color means good or bad and nothing else.
+
+4. Bold headline
+   Michroma ships one weight, so a browser bold would have looked fake. The
+   headline gets a hairline stroke in the same ink instead, which thickens it
+   properly.
+
+5. Health check branching
+   First screen now asks what kind of operation it is. Eight choices: property
+   management, real estate, medical or dental, law, accounting, retail or
+   restaurant, construction, something else. Each one swaps four of the twelve
+   questions for the version that bites in that vertical. Scoring model is
+   identical across all eight, so results stay comparable. The pick carries into
+   the lead form so nobody answers it twice, and it rides along in the webhook
+   payload as sector_track.
+
+STILL LIVE ON PURPOSE
+  $350 diagnostic price in the hero CTA, on services.html, and in the about
+  stats. That one is a working Square checkout link and the only price you state
+  publicly. Say the word and it comes out too.
+
+BEFORE YOU PUSH
+  WEBHOOK_URL at the top of the health-check.html script block is still empty.
+  While it is empty the form logs the payload to the browser console and shows
+  the report. Paste the n8n production URL in to start capturing leads.
+
+TESTED
+  All 8 sectors, best path and worst path, 621 assertions, no failures, nothing
+  written to console.error. Tag structure valid on all five pages. Zero dash
+  pauses and zero banned phrases sitewide.

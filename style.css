@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CLQ Technologies — style.css
+   CLQ Technologies style.css
    Enterprise-grade, bright and vibrant tech aesthetic matching CLQ brand materials.
    Fonts: Michroma (headings) / DM Sans (body). Accent blue #2b9bff, accent green #4dbb6a.
    ========================================================================== */
@@ -26,6 +26,11 @@
   --green-bg: #eafbf1;
   --green-border: #bfe8cc;
   --amber: #e8a020;
+  --red: #dd6259;
+
+  /* single-accent tints: the site runs on blue, status colours only mark good or bad */
+  --blue-bg: #eaf4ff;
+  --blue-border: #c3d9ee;
 
   --font-head: 'Michroma', sans-serif;
   --font-body: 'DM Sans', sans-serif;
@@ -70,12 +75,7 @@ h1, h2, h3, h4 {
 
 .accent { color: var(--blue); }
 
-.hero h1 .accent {
-  background: linear-gradient(120deg, var(--blue-bright), var(--green));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
+.hero h1 .accent { color: var(--blue); }
 
 /* ---------------- Buttons ---------------- */
 .btn {
@@ -210,7 +210,7 @@ h1, h2, h3, h4 {
   padding: 100px 0 70px;
   background:
     radial-gradient(ellipse 60% 50% at 80% 0%, rgba(43, 155, 255, 0.14), transparent),
-    radial-gradient(ellipse 50% 40% at 10% 100%, rgba(77, 187, 106, 0.1), transparent);
+    radial-gradient(ellipse 50% 40% at 10% 100%, rgba(43, 155, 255, 0.08), transparent);
   overflow: hidden;
 }
 
@@ -448,6 +448,17 @@ section[id] { scroll-margin-top: 88px; }
   margin-bottom: 16px;
 }
 
+/* Michroma ships one weight only. A hairline stroke in the same ink thickens it
+   properly instead of letting the browser fake a bold. */
+.section-head h2.h2-bold {
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  color: var(--heading);
+  -webkit-text-stroke: 0.7px var(--heading);
+  paint-order: stroke fill;
+}
+
 .section-sub {
   color: var(--text-dim);
   font-size: 15px;
@@ -628,6 +639,69 @@ section[id] { scroll-margin-top: 88px; }
 .process-card h3 { font-size: 17px; margin-bottom: 8px; }
 .process-card p { font-size: 13.5px; color: var(--text-dim); }
 
+/* ---------------- Diagnostic chart ---------------- */
+.diag-figure {
+  margin: 0 auto 40px;
+  max-width: 1000px;
+}
+
+.diag-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 50px -26px rgba(20, 40, 70, 0.4);
+}
+
+.diag-figure figcaption {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-mute);
+  margin-top: 16px;
+}
+
+/* SVG label type */
+.dgc-title  { font-family: var(--font-head); font-size: 19px; fill: var(--heading); }
+.dgc-sub    { font-family: var(--font-body); font-size: 14px; font-weight: 300; fill: var(--text-mute); }
+.dgc-pill   { font-family: var(--font-body); font-size: 12px; font-weight: 500; fill: var(--text-dim); }
+.dgc-h      { font-family: var(--font-body); font-size: 12px; font-weight: 500; fill: var(--text-mute); letter-spacing: 1.4px; text-transform: uppercase; }
+.dgc-room   { font-family: var(--font-body); font-size: 15px; font-weight: 500; fill: var(--heading); }
+.dgc-item   { font-family: var(--font-body); font-size: 15px; font-weight: 300; fill: var(--text); }
+.dgc-note   { font-family: var(--font-body); font-size: 13px; font-weight: 500; }
+.dgc-legend { font-family: var(--font-body); font-size: 13px; font-weight: 300; fill: var(--text-mute); }
+.dgc-ap     { font-family: var(--font-body); font-size: 12px; font-weight: 500; fill: var(--text-mute); }
+.dgc-good   { fill: #2f7d49; }
+.dgc-warn   { fill: #a86c05; }
+.dgc-bad    { fill: #b23f37; }
+
+.diag-cta {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.diag-cta-fine {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  max-width: 640px;
+  margin: 0 auto 72px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--text-mute);
+}
+.diag-cta-fine i { color: var(--blue); margin-top: 3px; flex-shrink: 0; }
+
+.tier-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 36px;
+}
+.tier-head h3 { font-size: 20px; margin-bottom: 10px; }
+
 /* ---------------- Pricing ---------------- */
 .pricing-grid {
   display: grid;
@@ -652,9 +726,9 @@ section[id] { scroll-margin-top: 88px; }
 }
 
 .price-card.featured {
-  border-color: var(--blue);
-  background: linear-gradient(160deg, #eaf4ff, #ffffff);
-  box-shadow: 0 30px 60px -30px rgba(43, 155, 255, 0.35);
+  border: 1.5px solid var(--blue);
+  background: var(--surface);
+  box-shadow: 0 24px 50px -28px rgba(43, 155, 255, 0.35);
 }
 .price-card.featured:hover {
   transform: translateY(-6px);
@@ -693,18 +767,15 @@ section[id] { scroll-margin-top: 88px; }
 .price-card h3 { font-size: 18px; margin-bottom: 4px; }
 .price-size { font-size: 13px; color: var(--text-mute); margin-bottom: 20px; }
 
-.price-amount {
-  font-family: var(--font-head);
-  font-size: 24px;
-  font-weight: 400;
-  color: var(--heading);
+.price-line {
+  font-size: 13px;
+  color: var(--text-dim);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  border: 0.5px solid var(--border);
+  margin-bottom: 22px;
 }
-.price-amount span { font-size: 14px; color: var(--text-mute); font-family: var(--font-body); font-weight: 400; }
-
-.price-sub { font-size: 12px; color: var(--text-mute); margin-bottom: 6px; }
-
-.price-retainer { font-size: 13px; color: var(--blue); font-weight: 500; margin-bottom: 22px; }
-.price-retainer span { color: var(--text-mute); font-weight: 400; }
 
 .price-features li {
   display: flex;
@@ -747,7 +818,7 @@ section[id] { scroll-margin-top: 88px; }
   transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .monitor-card:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: 0 14px 30px rgba(20, 40, 70, 0.14); }
-.monitor-card.monitor-highlight { border-color: var(--blue); background: linear-gradient(160deg, #eaf4ff, #ffffff); }
+.monitor-card.monitor-highlight { border: 1.5px solid var(--blue); background: var(--surface); }
 
 .monitor-level {
   font-size: 11px;
@@ -757,14 +828,6 @@ section[id] { scroll-margin-top: 88px; }
   color: var(--text-mute);
   margin-bottom: 8px;
 }
-
-.monitor-price {
-  font-family: var(--font-head);
-  font-size: 22px;
-  font-weight: 400;
-  color: var(--heading);
-}
-.monitor-price span { font-size: 13px; font-weight: 400; color: var(--text-mute); font-family: var(--font-body); }
 
 .monitor-sla {
   display: inline-flex;
@@ -965,9 +1028,9 @@ section[id] { scroll-margin-top: 88px; }
 
 /* ---------------- Final CTA ---------------- */
 .cta-banner {
-  background: var(--green-bg);
-  border-top: 0.5px solid var(--green-border);
-  border-bottom: 0.5px solid var(--green-border);
+  background: var(--blue-bg);
+  border-top: 0.5px solid var(--blue-border);
+  border-bottom: 0.5px solid var(--blue-border);
   padding: 90px 0;
 }
 
@@ -977,31 +1040,27 @@ section[id] { scroll-margin-top: 88px; }
 }
 
 .cta-inner h2 { font-size: 32px; margin-bottom: 16px; }
-.cta-inner p { color: #2f6b42; font-size: 15px; margin-bottom: 32px; }
+.cta-inner p { color: var(--text-dim); font-size: 15px; margin-bottom: 32px; }
 
 .cta-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
 
-.cta-banner .btn-primary {
-  background: var(--green);
-  color: #04140a;
-}
 .cta-banner .btn-outline {
-  border-color: #8fcda2;
-  color: #1f4a30;
+  border-color: var(--blue-border);
+  color: var(--heading);
 }
-.cta-banner .btn-outline:hover { border-color: var(--green); color: var(--green); }
+.cta-banner .btn-outline:hover { border-color: var(--blue); color: var(--blue); }
 
 .cta-contact {
   font-size: 13px;
-  color: #3f6b4d;
+  color: var(--text-mute);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   flex-wrap: wrap;
 }
-.cta-contact a { color: var(--green); text-decoration: underline; }
-.cta-divider { color: #9cc7ac; }
+.cta-contact a { color: var(--blue); text-decoration: underline; }
+.cta-divider { color: var(--text-faint); }
 
 /* ---------------- Footer ---------------- */
 .site-footer {
@@ -1106,6 +1165,21 @@ section[id] { scroll-margin-top: 88px; }
   .hero h1 { font-size: 32px; letter-spacing: -0.5px; }
   .section { padding: 64px 0; }
   .section-head h2 { font-size: 26px; }
+  .section-head h2.h2-bold { font-size: 25px; letter-spacing: -0.5px; -webkit-text-stroke-width: 0.5px; }
+
+  /* The diagnostic chart is dense. Below 720px let it scroll sideways at a
+     legible width rather than shrinking the labels into nothing. */
+  .diag-figure {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 0 24px 8px;
+  }
+  .diag-chart { min-width: 760px; }
+  .diag-figure figcaption { min-width: 760px; }
+  .diag-cta .btn { width: 100%; justify-content: center; }
+
   .work-grid { grid-template-columns: 1fr; grid-auto-rows: 220px; }
   .work-photo-large { grid-column: span 1; }
   .process-grid { grid-template-columns: 1fr; }

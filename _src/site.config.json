@@ -1,0 +1,21 @@
+{
+  "_README": "Every placeholder on the site lives here. Change a value, run: python3 _src/build.py",
+
+  "base_url": "https://clqtechs.com",
+  "gtm_id": "GTM-PWQZSPWD",
+
+  "phone_display": "(720) 599-0121",
+  "phone_tel": "+17205990121",
+  "email": "hello@clqtechs.com",
+
+  "booking_url": "",
+  "lead_endpoint": "",
+
+  "diagnostic_value": "$750",
+  "report_turnaround": "48 hours",
+  "onsite_time": "60 to 90 minutes",
+
+  "home_base": "Nevada, TX",
+  "google_reviews_url": "https://www.google.com/search?q=CLQ+Technologies#lrd=0x48dffa6e38007177:0x1c32db03f2984a51,1,,,,",
+  "google_rating": "5.0"
+}

@@ -1,0 +1,280 @@
+---
+out: index.html
+title: CLQ Technologies | Managed IT & Cybersecurity for DFW Offices | Free Diagnostic
+description: Managed IT, network and cybersecurity for Dallas-Fort Worth dental, medical, CPA, insurance, mortgage and title offices. Written security programs built for Texas SB 2610. Free office risk check and on-site diagnostic.
+nav: home
+priority: 1.0
+---
+<!--HEAD-->
+{{> schema-business}}
+{{> schema-faq}}
+<!--/HEAD-->
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div>
+      <a class="pill" href="free-diagnostic.html">Network diagnostic &middot; <s>{{diagnostic_value}}</s> <span class="tagx">Free</span> &middot; 5+ employees {{i:arrow-right}}</a>
+      <h1>Enterprise-grade security. <span class="grad">Without the enterprise price tag.</span></h1>
+      <p class="lede">IT, networks and written security programs for Dallas&ndash;Fort Worth offices that hold records criminals want: dental, medical, CPA, insurance, mortgage, title and dealers.</p>
+      {{> start}}
+    </div>
+    <div class="hero-visual">
+      {{> monitor}}
+      <span class="float-chip c2">{{i:map-pin}} Local tech, not a call center</span>
+      <span class="float-chip c1">{{i:shield-check}} Built for Texas SB 2610</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROOF + CITIES ============ -->
+<div class="proof">
+  <div class="container proof-in">
+    <div class="proof-stat">
+      <a href="{{google_reviews_url}}" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="5 out of 5 stars">{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}</span> <b>{{google_rating}}</b> on Google</a>
+      <span>{{i:shield-check}} Insured</span>
+      <span>{{i:user-check}} Background checked</span>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Plano</span><span>McKinney</span><span>Allen</span><span>Frisco</span><span>Wylie</span><span>Rockwall</span><span>Garland</span><span>Richardson</span><span>Murphy</span><span>Sachse</span><span>Rowlett</span><span>Royse City</span><span>Forney</span><span>Dallas</span>
+        <span>Plano</span><span>McKinney</span><span>Allen</span><span>Frisco</span><span>Wylie</span><span>Rockwall</span><span>Garland</span><span>Richardson</span><span>Murphy</span><span>Sachse</span><span>Rowlett</span><span>Royse City</span><span>Forney</span><span>Dallas</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ A BAD DAY ============ -->
+<section class="section" id="day">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">The day nobody plans for</p>
+      <h2>Every office gets one bad day. What matters is how it goes.</h2>
+      <p>The same failure, two ways. Flip between them.</p>
+    </div>
+    <div data-tabs class="reveal">
+      <div class="day-tabs" role="tablist" aria-label="Compare a bad day">
+        <span class="day-ind" aria-hidden="true"></span>
+        <button role="tab" id="t0" aria-controls="p0">Without a plan</button>
+        <button role="tab" id="t1" aria-controls="p1">With CLQ</button>
+      </div>
+      <ol class="day-panel" data-panel="0" id="p0" aria-labelledby="t0">
+        <li style="--n:0"><time>11:42 PM</time><h3>A drive fails</h3><p>Your main computer dies overnight. Nobody is watching it.</p></li>
+        <li style="--n:1"><time>7:55 AM</time><h3>The schedule won't open</h3><p>The front desk is locked out. Your first appointments are already in the lobby.</p></li>
+        <li style="--n:2"><time>9:30 AM</time><h3>Your IT guy can come Thursday</h3><p>Voicemail, then a text. You start calling people in.</p></li>
+        <li style="--n:3"><time>1:15 PM</time><h3>The backup stopped in March</h3><p>Nobody checked. Some of it is gone for good.</p></li>
+        <li style="--n:4"><time>5:00 PM</time><h3>A full day lost</h3><p>Everyone paid to sit idle. Every appointment rebooked. Tomorrow is still uncertain.</p></li>
+      </ol>
+      <ol class="day-panel" data-panel="1" id="p1" aria-labelledby="t1">
+        <li style="--n:0"><time>11:42 PM</time><h3>A drive fails</h3><p>Monitoring flags it in minutes. The alert comes to us, not you.</p></li>
+        <li style="--n:1"><time>11:58 PM</time><h3>We're already on it</h3><p>Systems move to the backup we restore-tested last month.</p></li>
+        <li style="--n:2"><time>6:30 AM</time><h3>Fixed before sunrise</h3><p>New drive in, everything checked, before anyone arrives.</p></li>
+        <li style="--n:3"><time>7:55 AM</time><h3>A normal morning</h3><p>The schedule opens. Patients and clients never notice.</p></li>
+        <li style="--n:4"><time>9:00 AM</time><h3>You get a short note</h3><p>What happened, what we did, and what it cost you: nothing.</p></li>
+      </ol>
+      <div class="day-sum" data-sum="0"><p><b>Most small offices are one bad night from this.</b> The free check shows how close yours is, in about three minutes.</p><a href="health-check.html" class="btn btn-primary" data-track="day_cta">Check my office {{i:arrow-right}}</a></div>
+      <div class="day-sum good" data-sum="1"><p><b>Our guarantee:</b> if your site goes down and we didn't catch it first, that month is free.</p><a href="health-check.html" class="btn btn-primary" data-track="day_cta">Check my office {{i:arrow-right}}</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE DIAGNOSTIC ============ -->
+<section class="section alt" id="diagnostic">
+  <div class="container split">
+    <div class="reveal">
+      <p class="eyebrow">The free diagnostic</p>
+      <h2>See exactly what's wrong. And what it costs to fix.</h2>
+      <p class="lede" style="margin-top:20px">We walk your office and hand you a written report. Every finding is rated, explained in plain English and priced. Normally {{diagnostic_value}}. Free for DFW offices.</p>
+      <ol class="num-list">
+        <li><span>01</span><div><b>On site, {{onsite_time}}</b></div><p>Your team keeps working while we test.</p></li>
+        <li><span>02</span><div><b>Every room, every login</b></div><p>Wi-Fi, firewall, backups, email sign-in, old accounts, guest access.</p></li>
+        <li><span>03</span><div><b>Your Texas tier</b></div><p>Where you stand on a written security program under SB 2610.</p></li>
+        <li><span>04</span><div><b>Report in {{report_turnaround}}</b></div><p>Most urgent first. One price per fix. No obligation.</p></li>
+      </ol>
+      <div class="btn-row" style="margin-top:34px">
+        <a href="health-check.html" class="btn btn-primary btn-lg" data-track="diag_cta">Start with the free check {{i:arrow-right}}</a>
+        <a href="free-diagnostic.html" class="link">What's included {{i:arrow-right}}</a>
+      </div>
+    </div>
+    <div class="reveal" style="--d:.1s">
+      <div class="doc" role="img" aria-label="Example diagnostic report: four findings, each rated and priced">
+        <div class="doc-head">
+          <div><small>Diagnostic report</small><h3>Allen family dental</h3><p class="doc-meta">14 staff &middot; 9 rooms &middot; Example</p></div>
+          <div class="doc-tally"><span class="chip red">3</span><span class="chip amber">2</span><span class="chip green">6</span></div>
+        </div>
+        <div class="doc-row"><span class="chip red">Urgent</span><b>No phone code on email</b><span class="price">$</span><p>9 of 14 accounts. One stolen password opens patient email.</p></div>
+        <div class="doc-row"><span class="chip red">Urgent</span><b>Backups never restore-tested</b><span class="price">$$</span><p>Last good copy unknown. Imaging not included.</p></div>
+        <div class="doc-row"><span class="chip red">Urgent</span><b>No written security program</b><span class="price">$$</span><p>Under 20 staff: passwords and training, written down.</p></div>
+        <div class="doc-row"><span class="chip amber">Soon</span><b>Guest Wi-Fi on staff network</b><span class="price">$</span><p>Lobby phones can see the front-desk PCs.</p></div>
+        <div class="doc-foot"><span>Exact prices in your report</span><b>One number, stated once</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEXAS LAW ============ -->
+<section class="section dark" id="texas">
+  <div class="container split">
+    <div class="reveal">
+      <p class="eyebrow">Texas SB 2610 &middot; in force Sept 1, 2025</p>
+      <h2>Texas now rewards offices that write it down.</h2>
+      <p class="law-big">With a qualifying written security program in place, a Texas business under 250 employees can't be hit with punitive damages after a breach.</p>
+      <p class="note">It limits punitive damages only. It doesn't stop a lawsuit. Not legal advice.</p>
+      <p style="margin-top:28px"><a class="link" href="texas-safe-harbor.html">How the safe harbor works {{i:arrow-right}}</a></p>
+    </div>
+    <div class="tiers-law reveal" style="--d:.1s">
+      <div class="tl hot"><span class="n">Under 20</span><b>Passwords and training</b><p>A simplified program. Most of the offices we serve start here.</p></div>
+      <div class="tl"><span class="n">20 to 99</span><b>CIS Controls, starter set</b><p>Implementation Group 1, written down and in place.</p></div>
+      <div class="tl"><span class="n">100 to 249</span><b>A full framework</b><p>NIST CSF, ISO 27000 or similar. HIPAA and GLBA count.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES BENTO ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>One partner for the network, the security and the paperwork.</h2>
+    </div>
+    <div class="bento">
+      <a class="cell img w4 reveal" href="services.html#network">
+        <img src="assets/img/install-rack.webp" alt="" width="900" height="1200" loading="lazy">
+        <div class="cell-in"><div class="ico">{{i:network}}</div><h3>Network &amp; Wi-Fi</h3><p>One enterprise system you own. Every room covered, guests walled off, no license trap.</p></div>
+      </a>
+      <a class="cell w2 reveal" style="--d:.05s" href="services.html#security">
+        <div class="ico">{{i:shield-lock}}</div><h3>Cybersecurity</h3><p>Phone codes on email, tested backups, old accounts shut off.</p>
+      </a>
+      <a class="cell w3 reveal" href="services.html#program">
+        <div class="ico">{{i:file-certificate}}</div><h3>Written security program</h3><p>Built to your SB 2610 tier and the rules you already fall under: HIPAA, HB 300, the FTC Safeguards Rule.</p><span class="link">See the Texas tiers {{i:arrow-right}}</span>
+      </a>
+      <a class="cell blue w3 reveal" style="--d:.05s" href="services.html#managed">
+        <div class="ico">{{i:activity}}</div><h3>Managed IT, every month</h3><p>Watched, patched and backed up. If your site goes down and we didn't catch it first, that month is free.</p><span class="link">How the retainer works {{i:arrow-right}}</span>
+      </a>
+    </div>
+    <div class="segs reveal">
+      <span class="seg">{{i:dental}} Dental, medical, chiro &amp; PT <small>HIPAA + HB 300</small></span>
+      <span class="seg">{{i:calculator}} CPA, tax &amp; bookkeeping <small>FTC Safeguards</small></span>
+      <span class="seg">{{i:building}} Insurance, mortgage &amp; title <small>GLBA</small></span>
+      <span class="seg">{{i:car}} Dealers with in-house financing <small>FTC Safeguards</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANS ============ -->
+<section class="section alt" id="pricing">
+  <div class="container">
+    <div class="head center reveal">
+      <p class="eyebrow">After the diagnostic</p>
+      <h2>Three build levels. One price, stated once.</h2>
+      <p>Every level includes your written security program and moves onto a monthly retainer.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Foundation</h3><p class="size">5 to 15 people</p>
+        <p>A single office that needs the basics done right.</p>
+        <ul>
+          <li>{{i:check}} Managed firewall and gateway</li>
+          <li>{{i:check}} Office-wide Wi-Fi, every room tested</li>
+          <li>{{i:check}} Guests off the staff network</li>
+          <li>{{i:check}} Backups set up and restore-tested</li>
+          <li>{{i:check}} Program: passwords and training</li>
+        </ul>
+        <a href="health-check.html" class="btn btn-ghost btn-full">Start free check</a>
+      </div>
+      <div class="plan hot reveal" style="--d:.06s">
+        <span class="badge">Most offices</span>
+        <h3>Command</h3><p class="size">16 to 30 people</p>
+        <p>A busy office with more devices, more logins, more risk.</p>
+        <ul>
+          <li>{{i:check}} Everything in Foundation</li>
+          <li>{{i:check}} Managed switching</li>
+          <li>{{i:check}} Separate staff, device and guest networks</li>
+          <li>{{i:check}} Phone codes on email for everyone</li>
+          <li>{{i:check}} Safe remote access</li>
+          <li>{{i:check}} Program to CIS Controls IG1</li>
+        </ul>
+        <a href="health-check.html" class="btn btn-primary btn-full" data-track="plan_cta">Start free check {{i:arrow-right}}</a>
+      </div>
+      <div class="plan reveal" style="--d:.12s">
+        <h3>Full Stack</h3><p class="size">31 to 50 people</p>
+        <p>Multiple suites or sites, or a heavier compliance load.</p>
+        <ul>
+          <li>{{i:check}} Everything in Command</li>
+          <li>{{i:check}} Full switch stack and site survey</li>
+          <li>{{i:check}} Intrusion detection and prevention</li>
+          <li>{{i:check}} Advanced firewall policies</li>
+          <li>{{i:check}} Quarterly on-site review</li>
+        </ul>
+        <a href="health-check.html" class="btn btn-ghost btn-full">Start free check</a>
+      </div>
+    </div>
+    <div class="guarantee reveal">
+      <div class="ico">{{i:shield-check}}</div>
+      <div><b>If your site goes down and we didn't catch it first, that month is free.</b><p>That's the guarantee on every managed retainer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="section" id="work">
+  <div class="container gal-head">
+    <div class="head reveal"><p class="eyebrow">In the field</p><h2>Clean work you can see.</h2></div>
+    <div class="gal-nav" data-gal="gal">
+      <button type="button" value="prev" aria-label="Previous photos">{{i:arrow-left}}</button>
+      <button type="button" value="next" aria-label="Next photos">{{i:arrow-right}}</button>
+    </div>
+  </div>
+  <div class="gal-wrap">
+    <div class="gallery" id="gal">
+      <figure><img src="assets/img/install-rack.webp" alt="Network rack build-out, cable managed" width="900" height="1200" loading="lazy"><figcaption>Rack build-out, cable managed</figcaption></figure>
+      <figure><img src="assets/img/install-ap-hpe-aruba.webp" alt="Access point installed on a ceiling" width="1050" height="1400" loading="lazy"><figcaption>Ceiling access point</figcaption></figure>
+      <figure><img src="assets/img/ubiquiti-rack-deployment.webp" alt="Ubiquiti network rack deployment" width="600" height="900" loading="lazy"><figcaption>Unified network rack</figcaption></figure>
+      <figure><img src="assets/img/install-ap-technician.webp" alt="Technician mounting a wireless access point" width="1050" height="1400" loading="lazy"><figcaption>Access point mount</figcaption></figure>
+      <figure><img src="assets/img/bank-teller-workstation.webp" alt="Secure workstation at a bank client" width="1050" height="1400" loading="lazy"><figcaption>Secure workstation, bank client</figcaption></figure>
+      <figure><img src="assets/img/conference-room.webp" alt="Client conference room" width="1050" height="1400" loading="lazy"><figcaption>Client walk-through</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section alt" id="reviews">
+  <div class="container">
+    <div class="head center reveal"><p class="eyebrow">{{google_rating}} on Google</p><h2>What clients say.</h2></div>
+    {{> reviews}}
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="container about">
+    <div class="about-photo reveal">
+      <img src="assets/img/headshot.webp" alt="Jaheem Colquhoun-Laird, founder of CLQ Technologies" width="640" height="800" loading="lazy">
+      <span class="float-chip">{{i:map-pin}} {{home_base}}</span>
+    </div>
+    <div class="reveal" style="--d:.08s">
+      <p class="eyebrow">About</p>
+      <h2>The vendor sells the box. The electrician pulls the wire. Nobody keeps it running. That's me.</h2>
+      <p>I'm Jaheem Colquhoun-Laird. I started CLQ Technologies for the offices everyone else overlooks: too small for the big IT firms, too important to run on a consumer router and a nephew who "knows computers."</p>
+      <p>When you call, you get the person who walked your office. Not a ticket queue.</p>
+      <div class="creds">
+        <span class="cred">{{i:shield-check}} Insured</span>
+        <span class="cred">{{i:user-check}} Background checked</span>
+        <span class="cred">{{i:certificate}} Lenovo certified</span>
+        <span class="cred">{{i:helmet}} OSHA 10</span>
+      </div>
+      <a href="health-check.html" class="btn btn-primary" data-track="about_cta">Start your free check {{i:arrow-right}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section alt" id="faq">
+  <div class="container faq-wrap">
+    <div class="head"><p class="eyebrow">Questions</p><h2>Straight answers.</h2><p>Something else? Call {{phone_display}}. You'll get Jaheem.</p></div>
+    {{> faq}}
+  </div>
+</section>
+
+{{> cta}}

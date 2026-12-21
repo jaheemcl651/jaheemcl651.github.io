@@ -1,0 +1,82 @@
+---
+out: free-diagnostic.html
+title: Free On-Site IT & Security Diagnostic for DFW Offices | CLQ Technologies
+description: A free on-site network and security diagnostic for Dallas-Fort Worth dental, medical, CPA, insurance, mortgage, title and dealer offices. Written report in 48 hours, normally $750.
+nav: diagnostic
+priority: 0.95
+---
+<!--HEAD-->
+{{> schema-business}}
+<!--/HEAD-->
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div>
+      <a class="pill" href="#included">Network diagnostic &middot; <s>{{diagnostic_value}}</s> <span class="tagx">Free</span> &middot; 5+ employees {{i:arrow-right}}</a>
+      <h1>Know exactly where your office stands. <span class="grad">In writing, for free.</span></h1>
+      <p class="lede">We walk your office for {{onsite_time}}, test everything that matters, and send a plain-English report in {{report_turnaround}}. Every finding rated and priced. No obligation.</p>
+      {{> start}}
+    </div>
+    <div class="hero-visual">
+      {{> monitor}}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="included">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">What we check</p>
+      <h2>Everything a quiz can't see.</h2>
+    </div>
+    <div class="bento">
+      <div class="cell w2 reveal"><div class="ico">{{i:wifi}}</div><h3>Wi-Fi, room by room</h3><p>Coverage, speed and dead zones, measured where people actually work.</p></div>
+      <div class="cell w2 reveal" style="--d:.05s"><div class="ico">{{i:shield-lock}}</div><h3>Firewall and network</h3><p>What's exposed, what's out of date, and who can see what.</p></div>
+      <div class="cell w2 reveal" style="--d:.1s"><div class="ico">{{i:database}}</div><h3>Backups</h3><p>Where they go, whether they run, and whether anything has ever been restored.</p></div>
+      <div class="cell w2 reveal"><div class="ico">{{i:mail}}</div><h3>Email sign-in</h3><p>Which accounts open with a password alone.</p></div>
+      <div class="cell w2 reveal" style="--d:.05s"><div class="ico">{{i:user-x}}</div><h3>Old accounts</h3><p>Former staff and vendors who still have a way in.</p></div>
+      <div class="cell w2 reveal" style="--d:.1s"><div class="ico">{{i:file-certificate}}</div><h3>Your written program</h3><p>Your Texas SB 2610 tier and the gap to close.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="head center reveal"><p class="eyebrow">How it works</p><h2>Four steps. No pressure.</h2></div>
+    <div class="steps">
+      <div class="step reveal"><span>01</span><h3>A short call</h3><p>Five minutes to confirm the basics and pick a time.</p></div>
+      <div class="step reveal" style="--d:.05s"><span>02</span><h3>On-site visit</h3><p>{{onsite_time}}. Your team keeps working.</p></div>
+      <div class="step reveal" style="--d:.1s"><span>03</span><h3>Written report</h3><p>In {{report_turnaround}}. Rated, priced, most urgent first.</p></div>
+      <div class="step reveal" style="--d:.15s"><span>04</span><h3>You decide</h3><p>A 15-minute walk-through. Fix it with us, yourself, or not at all.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="head reveal"><p class="eyebrow">Is it for you?</p><h2>Built for a specific kind of office.</h2></div>
+    <div class="fit">
+      <div class="yes reveal"><h3>{{i:circle-check}} A good fit</h3><ul>
+        <li>5 to 50 people in Dallas&ndash;Fort Worth</li>
+        <li>Dental, medical, chiro, PT, CPA, tax, insurance, mortgage, title or a dealer that finances</li>
+        <li>IT handled by a staff member, a relative or an outside tech you call when it breaks</li>
+        <li>You hold records the law expects you to protect</li>
+      </ul></div>
+      <div class="no reveal" style="--d:.06s"><h3>{{i:circle-x}} Probably not</h3><ul>
+        <li>You already have full-time IT staff in-house</li>
+        <li>Fewer than 5 people</li>
+        <li>You're outside DFW and need ongoing support</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container faq-wrap">
+    <div class="head"><p class="eyebrow">Questions</p><h2>Before you book.</h2></div>
+    {{> faq}}
+  </div>
+</section>
+
+{{> cta}}

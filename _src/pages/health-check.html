@@ -1,0 +1,42 @@
+---
+out: health-check.html
+title: Free Office Risk Check for DFW Offices (3 Minutes) | CLQ Technologies
+description: A free 3-minute risk check for Dallas-Fort Worth dental, medical, CPA, insurance, mortgage, title and dealer offices. Plain questions, an instant risk score, and your top fixes.
+nav: check
+layout: layout-flow
+priority: 0.9
+---
+<div class="flow">
+  <div class="flow-main">
+    <div class="flow-steps" id="flowSteps" aria-hidden="true"></div>
+    <div id="flowStage">
+      <noscript>
+        <h1 class="q-title">This check needs JavaScript turned on.</h1>
+        <p class="q-help">Prefer to talk it through? Call <a href="tel:{{phone_tel}}">{{phone_display}}</a> or email <a href="mailto:{{email}}">{{email}}</a>.</p>
+      </noscript>
+    </div>
+  </div>
+  <aside class="flow-side" aria-label="Your answers so far">
+    <div class="side-card"><h2>Your office</h2><ul class="side-list" id="sideList"></ul></div>
+    <div class="side-card side-trust">
+      <img src="assets/img/headshot.webp" alt="" width="640" height="800">
+      <p>&ldquo;I read every one of these myself. No list, no spam.&rdquo;<br><b>Jaheem</b>, founder</p>
+    </div>
+    <div class="side-card side-trust" style="align-items:center">
+      <span class="stars" role="img" aria-label="5 out of 5 stars">{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}{{i:star-filled}}</span>
+      <p><b>{{google_rating}}</b> on Google &middot; Insured &middot; Background checked</p>
+    </div>
+  </aside>
+</div>
+
+<template id="flowIcons">
+  <span data-i="dental">{{i:dental}}</span><span data-i="calculator">{{i:calculator}}</span><span data-i="building">{{i:building}}</span>
+  <span data-i="car">{{i:car}}</span><span data-i="building">{{i:building}}</span><span data-i="chevron-left">{{i:chevron-left}}</span>
+  <span data-i="arrow-right">{{i:arrow-right}}</span><span data-i="help">{{i:help}}</span><span data-i="clock">{{i:clock}}</span>
+  <span data-i="gauge">{{i:gauge}}</span><span data-i="lock">{{i:lock}}</span><span data-i="map-pin">{{i:map-pin}}</span>
+  <span data-i="circle-check">{{i:circle-check}}</span><span data-i="phone">{{i:phone}}</span>
+</template>
+
+<!--SCRIPTS-->
+<script src="assets/js/flow.js?v={{v}}" defer></script>
+<!--/SCRIPTS-->

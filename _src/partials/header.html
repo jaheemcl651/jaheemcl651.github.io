@@ -1,0 +1,16 @@
+<header class="site-header" id="siteHeader">
+  <nav class="nav container" aria-label="Main">
+    <a href="./" class="brand" aria-label="CLQ Technologies home">
+      <img src="assets/img/logo-header-dark.png" alt="CLQ Technologies" width="754" height="175">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="services.html"{{active:services}}>Services</a>
+      <a href="free-diagnostic.html"{{active:diagnostic}}>Free diagnostic</a>
+      <a href="texas-safe-harbor.html"{{active:safeharbor}}>Texas SB 2610</a>
+      <a href="dfw-service-area.html"{{active:area}}>Service area</a>
+      <a href="tel:{{phone_tel}}" class="nav-phone" data-track="call_click">{{i:phone}} {{phone_display}}</a>
+      <a href="health-check.html" class="btn btn-primary btn-sm" data-track="nav_cta">Start free check {{i:arrow-right}}</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </nav>
+</header>

@@ -1,0 +1,14 @@
+<form class="start" action="health-check.html" method="get" data-start>
+  <p class="start-q">What kind of office do you run?</p>
+  <div class="start-tiles" role="radiogroup" aria-label="Type of office">
+    <label class="tile"><input type="radio" name="type" value="medical"><span>{{i:dental}}<em>Dental &amp; medical</em></span></label>
+    <label class="tile"><input type="radio" name="type" value="cpa"><span>{{i:calculator}}<em>CPA &amp; tax</em></span></label>
+    <label class="tile"><input type="radio" name="type" value="finance"><span>{{i:building}}<em>Insurance, mortgage, title</em></span></label>
+    <label class="tile"><input type="radio" name="type" value="dealer"><span>{{i:car}}<em>Auto dealer</em></span></label>
+  </div>
+  <div class="start-row">
+    <label class="zip">{{i:map-pin}}<span class="sr-only">Office ZIP code</span><input name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="Office ZIP" autocomplete="postal-code"></label>
+    <button class="btn btn-primary btn-lg" type="submit" data-track="start_check">Start my free check {{i:arrow-right}}</button>
+  </div>
+  <p class="start-fine">{{i:clock}} About 3 minutes. Your risk score at the end. <a href="health-check.html?quick=1" data-track="start_quick">Skip it and just book</a></p>
+</form>

@@ -127,7 +127,7 @@
       later(function () {
         mon.classList.add('is-after');
         statusEl.textContent = 'After CLQ';
-        footEl.textContent = 'Same office, after the fixes. Watched every day.';
+        footEl.textContent = 'Every fix done. No office is ever 100, so we keep watching.';
         rows.forEach(function (li, i) {
           later(function () { setRow(li, 'green', li.querySelector('.mr-v').getAttribute('data-ta')); }, i * 260);
         });
